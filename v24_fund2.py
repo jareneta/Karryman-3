@@ -145,7 +145,7 @@ def build(close, raw, member, spy, fund, sig):
     valid = pd.DataFrame(False, index=sig, columns=cols)
     ttm = {k: pd.DataFrame(np.nan, index=sig, columns=cols) for k in TTM_COLS}
     for c in cols:
-        rows = (fund.get(base[c]) or {}).get('rows')
+        rows = (fund.get(c) or fund.get(base[c]) or {}).get('rows')
         if not rows:
             continue
         d, v = sec.fund_features(rows, sig)
@@ -212,6 +212,51 @@ def run(close, raw, member, spy, fund, level_k=K, n_perm=N_PERM):
     return out
 
 
+def load_splits(path):
+    """{ticker: [(fecha, razón)]} con la razón de cada split (4.0 = 4 por 1; 0.1 = contrasplit 1 por 10)."""
+    d = pd.read_parquet(path, columns=['date', 'ticker', 'stock_splits'])
+    d = d[d['stock_splits'].notna() & (d['stock_splits'] > 0) & (d['stock_splits'] != 1)]
+    out = {}
+    for t, dt, r in d.sort_values('date').itertuples(index=False):
+        out.setdefault(t, []).append((pd.Timestamp(dt), float(r)))
+    return out
+
+
+def split_after(splits, date):
+    """Producto de las razones de los splits posteriores a `date` (a unidades de hoy)."""
+    f = 1.0
+    for dt, r in splits or []:
+        if dt > pd.Timestamp(date):
+            f *= r
+    return f
+
+
+def adjust_rows(rows, splits):
+    """Pone BPA y acciones medias en unidades actuales (el precio del archivo ya está ajustado por splits):
+    BPA / razón posterior a su presentación; acciones x razón posterior a su presentación."""
+    if not splits:
+        return rows
+    out = []
+    for r in rows:
+        r = dict(r)
+        if r.get('eps') is not None and r.get('eps_filed'):
+            r['eps'] = r['eps'] / split_after(splits, r['eps_filed'])
+        if r.get('sh') is not None and r.get('sh_filed'):
+            r['sh'] = r['sh'] * split_after(splits, r['sh_filed'])
+        out.append(r)
+    return out
+
+
+def fund_by_label(fund, cols, splits):
+    """Fundamentales por etiqueta de columna con BPA y acciones ajustados por los splits de esa etiqueta."""
+    out = {}
+    for c in cols:
+        d = fund.get(base_ticker(c))
+        if d and d.get('rows'):
+            out[c] = {**d, 'rows': adjust_rows(d['rows'], splits.get(c))}
+    return out
+
+
 def raw_closes(path, start, end):
     d = pd.read_parquet(path, columns=['date', 'ticker', 'close'], filters=[('date', '>=', pd.Timestamp(start)), ('date', '<=', pd.Timestamp(end))])
     return d.dropna().pivot(index='date', columns='ticker', values='close').sort_index()
@@ -229,7 +274,8 @@ def main():
     raw = raw_closes(paths['prices.parquet'], '2010-06-01', rg.END_2015)
     bases = sorted({base_ticker(c) for c in close.columns})
     fund, _ = sec.fetch_many(bases)
-    print(f'SEC: {sum(1 for v in fund.values() if v.get("rows"))}/{len(bases)} · {time.time()-t0:.0f}s', flush=True)
+    fund = fund_by_label(fund, list(close.columns), load_splits(paths['prices.parquet']))
+    print(f'SEC: {sum(1 for v in fund.values() if v.get("rows"))} etiquetas con filas · {time.time()-t0:.0f}s', flush=True)
     out = {'commit': os.environ.get('GITHUB_SHA'), 'registro': 'docs/V24_H18_H19_VALORACION_Y_CALIDAD.md', 'datos': {'tag': a.tag, 'sha256': sha}, 'universo': info}
     out.update(run(close, raw, member, bench.reindex(close.index).ffill(), fund))
     print('RESUMEN_H18_H19 ' + json.dumps(out, default=float), flush=True)

@@ -19,3 +19,6 @@ CAGR, volatilidad, Sharpe, caída máxima, beta y correlación con SPY (rentabil
 
 ## 5. Limitaciones declaradas
 Capitalización aproximada (acciones medias diluidas, una clase de acciones, posibles desajustes con splits recientes); universo con datos de la SEC (empresas sin CIK no entran: puede faltar algún mega-valor deslistado); rentabilidades mensuales; sin impuestos; una sola muestra de 15 años en la que las mayores empresas tecnológicas dominaron: no extrapolable. No es una recomendación.
+
+## Enmienda 1 (2026-12-21): capitalización corregida
+Las dos primeras ejecuciones (50636895010 y 50637456115) dieron capitalizaciones imposibles por dos errores de datos (acciones medias derivadas por resta en el 4.º trimestre; precio del archivo ya ajustado por splits frente a acciones de la SEC en unidades de la fecha). La capitalización pasa a ser **precio del archivo × acciones ajustadas a unidades actuales con los splits**, con un tope de 10 billones de dólares como control de cordura. Se publican las 10 elegidas en fechas de muestra y los splits de AAPL, C, GE, NVDA, TSLA y GOOGL para verificar. Las dos primeras ejecuciones quedan como **inválidas**.

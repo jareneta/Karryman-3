@@ -47,3 +47,6 @@ Cambiar umbrales, criterios o cortes tras ver resultados; elegir el criterio ind
 
 ## Enmienda 1 (2026-12-20, antes de ejecutar H17)
 Una prueba con datos sintéticos mostró que con tantos empates en la puntuación (ocho criterios binarios) el corte por rango percentil medio puede dejar vacío el quintil superior. **Q5 = puntuación ≥ el percentil 80 de esa fecha; Q1 = puntuación ≤ el percentil 20; los empates en el corte entran en el grupo** (los grupos pueden superar el 20 % del universo). No cambia criterios, umbrales ni periodos. Se informa el tamaño medio de Q5 y del universo.
+
+## Enmienda 2 (2026-12-21): errores de datos corregidos y H17 repetida
+Se detectaron dos errores **de datos, no de criterios**: (1) las acciones medias se trataban como un flujo y el 4.º trimestre se derivaba como anual − 9 meses (sin sentido); (2) el BPA y las acciones presentados por la SEC están en las unidades de su fecha (sin ajustar por splits posteriores), por lo que las variaciones interanuales cruzaban splits de forma errónea. Corrección: acciones por trimestre sin restas y BPA/acciones convertidos a unidades actuales con los splits del propio archivo de precios. Criterios, umbrales y periodos **no cambian**; el resultado original (run 50628291134) queda como **superado**.

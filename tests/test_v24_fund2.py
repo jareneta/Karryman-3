@@ -81,3 +81,31 @@ class Integracion(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class Splits(unittest.TestCase):
+    def test_split_posterior_a_la_presentacion(self):
+        sp = [(pd.Timestamp('2020-08-31'), 4.0)]
+        self.assertEqual(f2.split_after(sp, '2020-02-01'), 4.0)
+        self.assertEqual(f2.split_after(sp, '2020-09-15'), 1.0)
+
+    def test_ajuste_de_bpa_y_acciones_a_unidades_actuales(self):
+        sp = [(pd.Timestamp('2020-08-31'), 4.0), (pd.Timestamp('2014-06-09'), 7.0)]
+        rows = [{'end': '2013-12-31', 'eps': 28.0, 'eps_filed': '2014-02-01', 'sh': 1000.0, 'sh_filed': '2014-02-01'},
+                {'end': '2019-12-31', 'eps': 16.0, 'eps_filed': '2020-02-01', 'sh': 4000.0, 'sh_filed': '2020-02-01'},
+                {'end': '2020-12-31', 'eps': 5.0, 'eps_filed': '2021-02-01', 'sh': 16000.0, 'sh_filed': '2021-02-01'}]
+        a = f2.adjust_rows(rows, sp)
+        self.assertEqual([r['eps'] for r in a], [1.0, 4.0, 5.0])
+        self.assertEqual([r['sh'] for r in a], [28000.0, 16000.0, 16000.0])
+
+    def test_capitalizacion_consistente_con_split(self):
+        """Precio ajustado (unidades actuales) x acciones ajustadas = capitalización real de la época."""
+        sp = [(pd.Timestamp('2020-08-31'), 4.0)]
+        real_price, real_shares = 400.0, 4.0e9                    # febrero de 2020
+        adj_price = real_price / 4.0                               # el archivo ya lo ajustó
+        sh = f2.adjust_rows([{'end': '2019-12-31', 'sh': real_shares, 'sh_filed': '2020-02-01'}], sp)[0]['sh']
+        self.assertAlmostEqual(adj_price * sh, real_price * real_shares)
+
+    def test_sin_splits_no_cambia(self):
+        rows = [{'end': '2019-12-31', 'eps': 2.0, 'eps_filed': '2020-02-01'}]
+        self.assertEqual(f2.adjust_rows(rows, None), rows)

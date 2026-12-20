@@ -46,3 +46,6 @@ Cambiar umbrales, cortes o variables tras ver resultados; elegir la mejor de las
 
 ## 8. Entregables
 `docs/V24_VEREDICTO_H18_H19.md` y `results/v24/v24_fund2_*.json`.
+
+## Enmienda 1 (2026-12-21): errores de datos corregidos y H18/H19 repetidas
+Mismos errores que en la enmienda 2 de H17, más uno específico de la valoración: el precio del archivo (`close`) **no es "sin ajustar"**: ya está ajustado por splits a las unidades actuales, mientras que las acciones de la SEC están en las unidades de la fecha. Corrección: acciones (y BPA) convertidas a unidades actuales con los splits posteriores a su fecha de presentación; capitalización = precio del archivo × acciones ajustadas. Criterios, umbrales y periodos **no cambian**. Los resultados originales (run 50634827543) y el rerun parcial (50637463512) quedan como **superados**; H19 (que no usa acciones) no debería cambiar.

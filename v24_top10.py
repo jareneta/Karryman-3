@@ -55,7 +55,7 @@ def run(close, raw, member, spy, fund):
     cols = list(close.columns)
     sh = pd.DataFrame(np.nan, index=sig, columns=cols)
     for c in cols:
-        rows = (fund.get(base_ticker(c)) or {}).get('rows')
+        rows = (fund.get(c) or fund.get(base_ticker(c)) or {}).get('rows')
         if rows:
             sh[c] = f2.ttm_daily(rows, sig)['sh'].to_numpy()
     rawp = raw.reindex(columns=cols).reindex(sig, method='ffill', tolerance=pd.Timedelta(days=5))
@@ -95,8 +95,11 @@ def main():
     raw = f2.raw_closes(paths['prices.parquet'], '2010-06-01', rg.END_2015)
     bases = sorted({base_ticker(c) for c in close.columns})
     fund, _ = sec.fetch_many(bases)
+    splits = f2.load_splits(paths['prices.parquet'])
+    fund = f2.fund_by_label(fund, list(close.columns), splits)
     out = {'commit': os.environ.get('GITHUB_SHA'), 'registro': 'docs/V24_TOP10_REPLICA.md', 'datos': {'tag': a.tag, 'sha256': sha}, 'universo': info}
     out.update(run(close, raw, member, bench.reindex(close.index).ffill(), fund))
+    out['splits_verificacion'] = {k: [(str(d.date()), r) for d, r in splits.get(k, []) if d >= pd.Timestamp('2009-01-01')] for k in ('AAPL', 'C', 'GE', 'NVDA', 'TSLA', 'GOOGL')}
     print('RESUMEN_TOP10 ' + json.dumps(out, default=float), flush=True)
     os.makedirs(os.path.dirname(a.output) or '.', exist_ok=True)
     json.dump(out, open(a.output, 'w'), indent=1, default=float)

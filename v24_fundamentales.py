@@ -128,7 +128,7 @@ def run(close, member, spy, fund, level, wins, sens=True):
     feats = {k: pd.DataFrame(np.nan, index=sig, columns=cols) for k in sec.FEATURES}
     valid = pd.DataFrame(False, index=sig, columns=cols)
     for c in cols:
-        rows = (fund.get(base[c]) or {}).get('rows')
+        rows = (fund.get(c) or fund.get(base[c]) or {}).get('rows')
         if not rows:
             continue
         d, v = sec.fund_features(rows, sig)
@@ -219,11 +219,13 @@ def main():
     p, member, bench, info = vb.load_sp500data(paths['prices.parquet'], paths['membership_intervals.parquet'], start='2014-01-01', end=rg.END_2015)
     close = p['close']
     bases = sorted({base_ticker(c) for c in close.columns})
+    import v24_fund2 as f2
     fund, ncik = sec.fetch_many(bases)
+    fund = f2.fund_by_label(fund, list(close.columns), f2.load_splits(paths['prices.parquet']))
     print(f'SEC: {sum(1 for v in fund.values() if v.get("rows"))}/{len(bases)} bases con filas · {time.time()-t0:.0f}s', flush=True)
     wins = [('S1_2015_2020', rg.S1), ('S2_2021_2026', rg.S2), ('todo', rg.FULL_2015)]
     out = {'regimen': rg.ACTIVE, 'commit': os.environ.get('GITHUB_SHA'), 'registro': 'docs/V24_H17_FUNDAMENTALES.md', 'datos': {'tag': a.tag, 'sha256': sha},
-           'universo': info, 'bases_con_fundamentales': int(sum(1 for v in fund.values() if v.get('rows'))), 'bases_totales': len(bases)}
+           'universo': info, 'etiquetas_con_fundamentales': int(sum(1 for v in fund.values() if v.get('rows'))), 'bases_totales': len(bases)}
     out.update(run(close, member, bench.reindex(close.index).ffill(), fund, 1 - 0.05 / K, wins))
     print('RESUMEN_H17 ' + json.dumps(out, default=float), flush=True)
     os.makedirs(os.path.dirname(a.output) or '.', exist_ok=True)
