@@ -7,7 +7,7 @@ on:
         required: false
         default: 'legacy'
       mode:
-        description: 'backtest | fuentes | tests | hipotesis | replica_h2 | tiingo | tiingo_limites | h5 | h6 | h7 | h7_explor | h8 | sic | h9b | h10 | h11 | h12 | h13 | h14 | snapshot | escaneo | dip_tipos | dip_hoy | h15 | h16 | mercado_hoy | dip_burbujas | fng_descarga | h17 | h18_h19 | top10 | barrido_param | h20 | h21'
+        description: 'backtest | fuentes | tests | hipotesis | replica_h2 | tiingo | tiingo_limites | h5 | h6 | h7 | h7_explor | h8 | sic | h9b | h10 | h11 | h12 | h13 | h14 | snapshot | escaneo | dip_tipos | dip_hoy | h15 | h16 | mercado_hoy | dip_burbujas | fng_descarga | h17 | h18_h19 | top10 | barrido_param | h20 | h21 | h22'
         required: false
         default: 'backtest'
       symbols:
@@ -57,7 +57,7 @@ jobs:
           python-version: '3.11'
       - run: pip install -r requirements.txt lxml pyarrow
       - name: Pruebas del motor V24 y auditoría independiente
-        run: python -m unittest tests.test_v24_engine tests.test_v24_audit tests.test_v24_sp500data tests.test_v24_h5 tests.test_v24_h6 tests.test_v24_h7 tests.test_v24_kell tests.test_v24_dip tests.test_v24_oneil tests.test_v24_overlay tests.test_v24_lev tests.test_v24_statarb tests.test_v24_macro tests.test_v24_scan tests.test_v24_regimen tests.test_v24_dip_tipos tests.test_v24_screener tests.test_v24_exposure tests.test_v24_mercado_hoy tests.test_v24_dip_burbujas tests.test_v24_fundamentales tests.test_v24_fund2 tests.test_v24_top10 tests.test_v24_scan_params tests.test_v24_h20 tests.test_v24_luk tests.test_system_backtest -v
+        run: python -m unittest tests.test_v24_engine tests.test_v24_audit tests.test_v24_sp500data tests.test_v24_h5 tests.test_v24_h6 tests.test_v24_h7 tests.test_v24_kell tests.test_v24_dip tests.test_v24_oneil tests.test_v24_overlay tests.test_v24_lev tests.test_v24_statarb tests.test_v24_macro tests.test_v24_scan tests.test_v24_regimen tests.test_v24_dip_tipos tests.test_v24_screener tests.test_v24_exposure tests.test_v24_mercado_hoy tests.test_v24_dip_burbujas tests.test_v24_fundamentales tests.test_v24_fund2 tests.test_v24_top10 tests.test_v24_scan_params tests.test_v24_h20 tests.test_v24_luk tests.test_v24_growth tests.test_system_backtest -v
       - name: Backtest V24 (investigación, sin órdenes)
         if: ${{ inputs.mode == 'backtest' || inputs.mode == '' }}
         env:
@@ -147,6 +147,11 @@ jobs:
       - name: H21 aproximación mecánica a Martin Luk
         if: ${{ inputs.mode == 'h21' }}
         run: python v24_luk.py --output data/v24_luk.json
+      - name: H22 sistemas en el universo de crecimiento
+        if: ${{ inputs.mode == 'h22' }}
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python v24_growth.py --output data/v24_growth.json
       - name: Contraste de H12, S&P 500 2x con filtro de tendencia (prueba final bloqueada)
         if: ${{ inputs.mode == 'h12' }}
         run: python v24_lev.py --output data/v24_lev.json
