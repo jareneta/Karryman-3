@@ -1,0 +1,327 @@
+{
+ "commit": "5a2c00534fcc1e3d889a4433c65cafee948bb998",
+ "registro": "docs/V24_TOP10_REPLICA.md",
+ "datos": {
+  "tag": "snapshot-2026-11",
+  "sha256": {
+   "prices.parquet": "7b58eeafc855a502469fc5090eb703f76516172deebe13d51609fd6eb2c5f3f5",
+   "membership_intervals.parquet": "1e22ffca5e15d52872912413c55e64ead85bbb835e2148f5bbaaf84f33ea7cd0"
+  }
+ },
+ "universo": {
+  "filas_precios_usadas": 2966788,
+  "series": 844,
+  "por_fuente": {
+   "yahoo": 2499966,
+   "tiingo": 352842,
+   "wiki": 85130,
+   "crsp": 21233,
+   "kaggle": 4264,
+   "kaggle-splice": 1870,
+   "archive-tsaustin": 1178,
+   "archive-patch": 157,
+   "crsp-patch": 130,
+   "nasdaq-patch": 9,
+   "wiki-patch": 5,
+   "tiingo-patch": 4
+  },
+  "miembros_con_precio_por_dia": {
+   "media": 502.8,
+   "min": 499,
+   "max": 509
+  }
+ },
+ "cobertura_capitalizacion_pct": 81.4,
+ "ventanas": {
+  "2011_2014": {
+   "Top10_cap": {
+    "cagr_pct": 11.59,
+    "sharpe": 1.05,
+    "max_dd_mensual_pct": -7.4,
+    "meses": 48,
+    "vol_anual_pct": 11.0,
+    "beta_vs_spy": 0.68,
+    "correlacion_vs_spy": 0.82,
+    "error_seguimiento_anual_pct": 7.6
+   },
+   "Top10_igual": {
+    "cagr_pct": 10.32,
+    "sharpe": 0.98,
+    "max_dd_mensual_pct": -8.1,
+    "meses": 48,
+    "vol_anual_pct": 10.6,
+    "beta_vs_spy": 0.69,
+    "correlacion_vs_spy": 0.86,
+    "error_seguimiento_anual_pct": 6.8
+   },
+   "SPY": {
+    "cagr_pct": 13.79,
+    "sharpe": 1.05,
+    "max_dd_mensual_pct": -18.5,
+    "meses": 48
+   },
+   "rotacion_media_mensual_pct": 10.3,
+   "cuota_top10_en_capitalizacion_con_datos_pct": 22.5
+  },
+  "2015_2020": {
+   "Top10_cap": {
+    "cagr_pct": 22.98,
+    "sharpe": 1.18,
+    "max_dd_mensual_pct": -18.0,
+    "meses": 72,
+    "vol_anual_pct": 19.2,
+    "beta_vs_spy": 1.04,
+    "correlacion_vs_spy": 0.921,
+    "error_seguimiento_anual_pct": 7.5
+   },
+   "Top10_igual": {
+    "cagr_pct": 17.96,
+    "sharpe": 1.04,
+    "max_dd_mensual_pct": -19.6,
+    "meses": 72,
+    "vol_anual_pct": 17.4,
+    "beta_vs_spy": 0.98,
+    "correlacion_vs_spy": 0.958,
+    "error_seguimiento_anual_pct": 5.0
+   },
+   "SPY": {
+    "cagr_pct": 13.13,
+    "sharpe": 0.82,
+    "max_dd_mensual_pct": -23.8,
+    "meses": 72
+   },
+   "rotacion_media_mensual_pct": 11.1,
+   "cuota_top10_en_capitalizacion_con_datos_pct": 23.7
+  },
+  "2021_2026": {
+   "Top10_cap": {
+    "cagr_pct": 17.68,
+    "sharpe": 0.82,
+    "max_dd_mensual_pct": -38.6,
+    "meses": 69,
+    "vol_anual_pct": 23.1,
+    "beta_vs_spy": 1.35,
+    "correlacion_vs_spy": 0.837,
+    "error_seguimiento_anual_pct": 13.6
+   },
+   "Top10_igual": {
+    "cagr_pct": 20.58,
+    "sharpe": 0.95,
+    "max_dd_mensual_pct": -36.4,
+    "meses": 69,
+    "vol_anual_pct": 22.4,
+    "beta_vs_spy": 1.31,
+    "correlacion_vs_spy": 0.836,
+    "error_seguimiento_anual_pct": 13.1
+   },
+   "SPY": {
+    "cagr_pct": 14.42,
+    "sharpe": 1.02,
+    "max_dd_mensual_pct": -22.4,
+    "meses": 69
+   },
+   "rotacion_media_mensual_pct": 8.4,
+   "cuota_top10_en_capitalizacion_con_datos_pct": 34.7
+  },
+  "todo": {
+   "Top10_cap": {
+    "cagr_pct": 18.07,
+    "sharpe": 0.97,
+    "max_dd_mensual_pct": -38.6,
+    "meses": 189,
+    "vol_anual_pct": 19.1,
+    "beta_vs_spy": 1.07,
+    "correlacion_vs_spy": 0.847,
+    "error_seguimiento_anual_pct": 10.2
+   },
+   "Top10_igual": {
+    "cagr_pct": 16.9,
+    "sharpe": 0.96,
+    "max_dd_mensual_pct": -36.4,
+    "meses": 189,
+    "vol_anual_pct": 18.0,
+    "beta_vs_spy": 1.03,
+    "correlacion_vs_spy": 0.862,
+    "error_seguimiento_anual_pct": 9.2
+   },
+   "SPY": {
+    "cagr_pct": 13.76,
+    "sharpe": 0.94,
+    "max_dd_mensual_pct": -23.8,
+    "meses": 189
+   },
+   "rotacion_media_mensual_pct": 9.9,
+   "cuota_top10_en_capitalizacion_con_datos_pct": 27.4
+  }
+ },
+ "top10_en_fechas_de_muestra": {
+  "2011-01-31": [
+   "AAPL (317 mil M$)",
+   "MSFT (238 mil M$)",
+   "IBM (206 mil M$)",
+   "WMT (204 mil M$)",
+   "CVX (191 mil M$)",
+   "PG (189 mil M$)",
+   "JPM (178 mil M$)",
+   "WFC (171 mil M$)",
+   "JNJ (167 mil M$)",
+   "ORCL (164 mil M$)"
+  ],
+  "2015-01-30": [
+   "AAPL (689 mil M$)",
+   "MSFT (335 mil M$)",
+   "JNJ (287 mil M$)",
+   "WFC (276 mil M$)",
+   "WMT (275 mil M$)",
+   "GE (245 mil M$)",
+   "PG (243 mil M$)",
+   "JPM (206 mil M$)",
+   "META (202 mil M$)",
+   "PFE (200 mil M$)"
+  ],
+  "2018-12-31": [
+   "MSFT (789 mil M$)",
+   "AAPL (789 mil M$)",
+   "AMZN (752 mil M$)",
+   "META (382 mil M$)",
+   "JNJ (352 mil M$)",
+   "JPM (331 mil M$)",
+   "WMT (274 mil M$)",
+   "PFE (261 mil M$)",
+   "BAC (251 mil M$)",
+   "UNH (245 mil M$)"
+  ],
+  "2021-12-31": [
+   "AAPL (2995 mil M$)",
+   "MSFT (2545 mil M$)",
+   "AMZN (1717 mil M$)",
+   "TSLA (1187 mil M$)",
+   "META (962 mil M$)",
+   "NVDA (746 mil M$)",
+   "UNH (480 mil M$)",
+   "JPM (476 mil M$)",
+   "JNJ (458 mil M$)",
+   "HD (437 mil M$)"
+  ],
+  "2024-12-31": [
+   "AAPL (3858 mil M$)",
+   "NVDA (3327 mil M$)",
+   "MSFT (3149 mil M$)",
+   "GOOG (2418 mil M$)",
+   "GOOGL (2403 mil M$)",
+   "AMZN (2355 mil M$)",
+   "META (1522 mil M$)",
+   "TSLA (1412 mil M$)",
+   "AVGO (1108 mil M$)",
+   "WMT (730 mil M$)"
+  ],
+  "2026-09-30": [
+   "NVDA (5546 mil M$)",
+   "AAPL (4900 mil M$)",
+   "GOOGL (4235 mil M$)",
+   "GOOG (4194 mil M$)",
+   "MSFT (3823 mil M$)",
+   "AMZN (2716 mil M$)",
+   "META (1861 mil M$)",
+   "AVGO (1716 mil M$)",
+   "TSLA (1256 mil M$)",
+   "MU (1220 mil M$)"
+  ]
+ },
+ "diagnostico_grandes_por_volumen_sin_capitalizacion": {
+  "2011-01-31": [
+   "CHK",
+   "BTUUQ-201704",
+   "GOOGL",
+   "GE",
+   "XOM"
+  ],
+  "2015-01-30": [
+   "CHK",
+   "GOOGL",
+   "GOOG",
+   "XOM"
+  ],
+  "2018-12-31": [
+   "GOOGL",
+   "GOOG",
+   "V",
+   "BRK-B"
+  ],
+  "2021-12-31": [
+   "GOOGL",
+   "GOOG",
+   "V"
+  ],
+  "2024-12-31": [
+   "SMCI"
+  ],
+  "2026-09-30": []
+ },
+ "splits_verificacion": {
+  "AAPL": [
+   [
+    "2014-06-09",
+    7.0
+   ],
+   [
+    "2020-08-31",
+    4.0
+   ]
+  ],
+  "C": [
+   [
+    "2011-05-09",
+    0.1
+   ]
+  ],
+  "GE": [
+   [
+    "2019-02-26",
+    1.04
+   ],
+   [
+    "2021-08-02",
+    0.125
+   ],
+   [
+    "2023-01-04",
+    1.281
+   ],
+   [
+    "2024-04-02",
+    1.253
+   ]
+  ],
+  "NVDA": [
+   [
+    "2021-07-20",
+    4.0
+   ],
+   [
+    "2024-06-10",
+    10.0
+   ]
+  ],
+  "TSLA": [
+   [
+    "2020-08-31",
+    5.0
+   ],
+   [
+    "2022-08-25",
+    3.0
+   ]
+  ],
+  "GOOGL": [
+   [
+    "2014-04-03",
+    1.998
+   ],
+   [
+    "2022-07-18",
+    20.0
+   ]
+  ]
+ }
+}
