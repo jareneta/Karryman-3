@@ -44,3 +44,6 @@ Sesgo de supervivencia en los fundamentales: la SEC solo mapea ticker→CIK de e
 
 ## 8. Qué NO se hará
 Cambiar umbrales, criterios o cortes tras ver resultados; elegir el criterio individual "mejor" como primario; añadir valoración a posteriori; presentar el descriptivo como evidencia.
+
+## Enmienda 1 (2026-12-20, antes de ejecutar H17)
+Una prueba con datos sintéticos mostró que con tantos empates en la puntuación (ocho criterios binarios) el corte por rango percentil medio puede dejar vacío el quintil superior. **Q5 = puntuación ≥ el percentil 80 de esa fecha; Q1 = puntuación ≤ el percentil 20; los empates en el corte entran en el grupo** (los grupos pueden superar el 20 % del universo). No cambia criterios, umbrales ni periodos. Se informa el tamaño medio de Q5 y del universo.
