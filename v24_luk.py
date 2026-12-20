@@ -47,7 +47,7 @@ def simulate(entries, p, stop, e9, spy, fee=FEE):
             continue
         c, o, l, e = p['close'][t].to_numpy(), p['open'][t].to_numpy(), p['low'][t].to_numpy(), e9[t].to_numpy()
         s, ent = float(stop[t].iloc[i]), float(c[i + 1])
-        if not (ent > s > 0):
+        if not (ent > s > 0) or not 0.01 <= (ent - s) / ent <= 0.10:
             continue
         xi, px = None, None
         for j in range(i + 2, min(i + 2 + MAX_HOLD, len(idx))):
@@ -60,6 +60,8 @@ def simulate(entries, p, stop, e9, spy, fee=FEE):
         if xi is None:
             xi = min(i + 1 + MAX_HOLD, len(idx) - 1)
             px = float(c[xi])
+        if not np.isfinite(px):
+            continue
         busy[t] = xi
         risk = (ent - s) / ent
         ret = px / ent - 1 - 2 * fee

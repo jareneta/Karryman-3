@@ -28,3 +28,6 @@ Si A1–A5 se cumplen solo habrá "candidata": para decir que supera al S&P 500 
 
 ## 5. Limitaciones declaradas
 Aproximación diaria de una operativa intradía discrecional; operaciones solapadas y correlacionadas entre sí; solo S&P 500 (Luk opera small/mid caps de crecimiento); los parámetros son una interpretación mía; sin look-ahead pero con la entrada al cierre siguiente (peor que su entrada intradía).
+
+## Enmienda 1 (2026-12-20, tras la primera ejecución, run 50679268906 inválida)
+La primera ejecución dio R medios NaN y un R de −1,1·10⁹ en la réplica: el filtro de riesgo 1–10 % se aplicaba con el cierre de la señal, no con el precio de entrada (cierre siguiente), de modo que había entradas con riesgo ≈ 0. Se corrige para que el filtro se aplique al riesgo real de entrada, como dice la sección 2, y se descartan precios de salida no finitos. No cambia ningún parámetro ni criterio. El resultado de esa ejecución se mueve a `results/v24/invalidos/`.
