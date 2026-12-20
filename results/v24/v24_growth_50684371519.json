@@ -1,0 +1,605 @@
+{
+ "commit": "a1cb7270e97c8a5509171b82728438fc41306732",
+ "registro": "docs/V24_H22_SISTEMAS_EN_CRECIMIENTO.md",
+ "datos": {
+  "tag": "snapshot-2026-11",
+  "sha256": {
+   "prices.parquet": "7b58eeafc855a502469fc5090eb703f76516172deebe13d51609fd6eb2c5f3f5",
+   "membership_intervals.parquet": "1e22ffca5e15d52872912413c55e64ead85bbb835e2148f5bbaaf84f33ea7cd0"
+  }
+ },
+ "universo": {
+  "filas_precios_usadas": 2966788,
+  "series": 844,
+  "por_fuente": {
+   "yahoo": 2499966,
+   "tiingo": 352842,
+   "wiki": 85130,
+   "crsp": 21233,
+   "kaggle": 4264,
+   "kaggle-splice": 1870,
+   "archive-tsaustin": 1178,
+   "archive-patch": 157,
+   "crsp-patch": 130,
+   "nasdaq-patch": 9,
+   "wiki-patch": 5,
+   "tiingo-patch": 4
+  },
+  "miembros_con_precio_por_dia": {
+   "media": 502.8,
+   "min": 499,
+   "max": 509
+  }
+ },
+ "cobertura_crecimiento": {
+  "dias_miembro_en_crecimiento_pct": 13.6,
+  "miembros_crecimiento_medio_por_dia": 68.5
+ },
+ "sistemas": {
+  "H7_minervini": {
+   "crecimiento": {
+    "S1": {
+     "trades": 28,
+     "expectancy_R": 0.5768,
+     "ci95_R": [
+      -0.2501,
+      1.4275
+     ],
+     "win_rate_pct": 46.4
+    },
+    "S2": {
+     "trades": 45,
+     "expectancy_R": -0.044,
+     "ci95_R": [
+      -0.5848,
+      0.5539
+     ],
+     "win_rate_pct": 28.9
+    },
+    "todo": {
+     "trades": 73,
+     "expectancy_R": 0.1941,
+     "ci95_R": [
+      -0.2596,
+      0.6821
+     ],
+     "win_rate_pct": 35.6
+    },
+    "replica_2011_2014": {
+     "trades": 24,
+     "expectancy_R": 0.7115,
+     "ci95_R": [
+      -0.1206,
+      1.5379
+     ],
+     "win_rate_pct": 45.8
+    }
+   },
+   "universo_completo": {
+    "S1": {
+     "trades": 274,
+     "expectancy_R": 0.6223,
+     "ci95_R": [
+      0.3574,
+      0.8903
+     ],
+     "win_rate_pct": 43.1
+    },
+    "S2": {
+     "trades": 251,
+     "expectancy_R": 0.1426,
+     "ci95_R": [
+      -0.0997,
+      0.3928
+     ],
+     "win_rate_pct": 33.9
+    },
+    "todo": {
+     "trades": 525,
+     "expectancy_R": 0.393,
+     "ci95_R": [
+      0.2127,
+      0.577
+     ],
+     "win_rate_pct": 38.7
+    },
+    "replica_2011_2014": {
+     "trades": 204,
+     "expectancy_R": 0.7177,
+     "ci95_R": [
+      0.3964,
+      1.0313
+     ],
+     "win_rate_pct": 43.6
+    }
+   },
+   "vs_placebo_ic95": {
+    "dif_R": 0.1343,
+    "ic95": [
+     -0.3908,
+     0.6674
+    ]
+   },
+   "vs_universo_completo_ic95": {
+    "dif_R": -0.1989,
+    "ic95": [
+     -0.6541,
+     0.2487
+    ]
+   },
+   "ic_R_nivel_bonferroni": [
+    -0.439,
+    0.8236
+   ],
+   "criterios": {
+    "G1": false,
+    "G2": false,
+    "G3": false,
+    "G4": false,
+    "G5": true,
+    "candidato": false,
+    "el_crecimiento_ayuda": false
+   }
+  },
+  "H8_kell": {
+   "crecimiento": {
+    "S1": {
+     "trades": 595,
+     "expectancy_R": 0.3547,
+     "ci95_R": [
+      0.1265,
+      0.5885
+     ],
+     "win_rate_pct": 39.3
+    },
+    "S2": {
+     "trades": 1125,
+     "expectancy_R": -0.1589,
+     "ci95_R": [
+      -0.3126,
+      -0.0048
+     ],
+     "win_rate_pct": 29.2
+    },
+    "todo": {
+     "trades": 1720,
+     "expectancy_R": 0.0188,
+     "ci95_R": [
+      -0.1132,
+      0.1502
+     ],
+     "win_rate_pct": 32.7
+    },
+    "replica_2011_2014": {
+     "trades": 515,
+     "expectancy_R": 0.0531,
+     "ci95_R": [
+      -0.1417,
+      0.2442
+     ],
+     "win_rate_pct": 35.5
+    }
+   },
+   "universo_completo": {
+    "S1": {
+     "trades": 6490,
+     "expectancy_R": 0.1297,
+     "ci95_R": [
+      0.0573,
+      0.1993
+     ],
+     "win_rate_pct": 36.2
+    },
+    "S2": {
+     "trades": 5554,
+     "expectancy_R": 0.0097,
+     "ci95_R": [
+      -0.0562,
+      0.078
+     ],
+     "win_rate_pct": 33.0
+    },
+    "todo": {
+     "trades": 12044,
+     "expectancy_R": 0.0744,
+     "ci95_R": [
+      0.0245,
+      0.125
+     ],
+     "win_rate_pct": 34.7
+    },
+    "replica_2011_2014": {
+     "trades": 4786,
+     "expectancy_R": 0.2001,
+     "ci95_R": [
+      0.1218,
+      0.2814
+     ],
+     "win_rate_pct": 36.4
+    }
+   },
+   "vs_placebo_ic95": {
+    "dif_R": -0.035,
+    "ic95": [
+     -0.2151,
+     0.1472
+    ]
+   },
+   "vs_universo_completo_ic95": {
+    "dif_R": -0.0556,
+    "ic95": [
+     -0.1952,
+     0.0944
+    ]
+   },
+   "ic_R_nivel_bonferroni": [
+    -0.1599,
+    0.1856
+   ],
+   "criterios": {
+    "G1": false,
+    "G2": false,
+    "G3": false,
+    "G4": false,
+    "G5": false,
+    "candidato": false,
+    "el_crecimiento_ayuda": false
+   }
+  },
+  "H9b_caidas": {
+   "crecimiento": {
+    "S1": {
+     "trades": 188,
+     "expectancy_R": 0.1444,
+     "ci95_R": [
+      0.0545,
+      0.231
+     ],
+     "win_rate_pct": 73.9
+    },
+    "S2": {
+     "trades": 990,
+     "expectancy_R": 0.0636,
+     "ci95_R": [
+      0.0179,
+      0.11
+     ],
+     "win_rate_pct": 63.5
+    },
+    "todo": {
+     "trades": 1178,
+     "expectancy_R": 0.0765,
+     "ci95_R": [
+      0.0343,
+      0.1175
+     ],
+     "win_rate_pct": 65.2
+    },
+    "replica_2011_2014": {
+     "trades": 232,
+     "expectancy_R": 0.0664,
+     "ci95_R": [
+      -0.0249,
+      0.1541
+     ],
+     "win_rate_pct": 68.1
+    }
+   },
+   "universo_completo": {
+    "S1": {
+     "trades": 1192,
+     "expectancy_R": 0.0215,
+     "ci95_R": [
+      -0.015,
+      0.0576
+     ],
+     "win_rate_pct": 66.7
+    },
+    "S2": {
+     "trades": 2566,
+     "expectancy_R": 0.0737,
+     "ci95_R": [
+      0.0464,
+      0.0996
+     ],
+     "win_rate_pct": 65.5
+    },
+    "todo": {
+     "trades": 3758,
+     "expectancy_R": 0.0571,
+     "ci95_R": [
+      0.0361,
+      0.0785
+     ],
+     "win_rate_pct": 65.9
+    },
+    "replica_2011_2014": {
+     "trades": 889,
+     "expectancy_R": 0.0768,
+     "ci95_R": [
+      0.0327,
+      0.1174
+     ],
+     "win_rate_pct": 67.5
+    }
+   },
+   "vs_placebo_ic95": {
+    "dif_R": 0.0737,
+    "ic95": [
+     -0.0024,
+     0.1479
+    ]
+   },
+   "vs_universo_completo_ic95": {
+    "dif_R": 0.0194,
+    "ic95": [
+     -0.0337,
+     0.0732
+    ]
+   },
+   "ic_R_nivel_bonferroni": [
+    0.0214,
+    0.1318
+   ],
+   "criterios": {
+    "G1": true,
+    "G2": true,
+    "G3": false,
+    "G4": false,
+    "G5": true,
+    "candidato": false,
+    "el_crecimiento_ayuda": false
+   }
+  },
+  "H10_oneil": {
+   "crecimiento": {
+    "S1": {
+     "trades": 10,
+     "expectancy_R": -0.7175,
+     "ci95_R": [
+      -1.7974,
+      0.4745
+     ],
+     "win_rate_pct": 20.0
+    },
+    "S2": {
+     "trades": 23,
+     "expectancy_R": -0.0097,
+     "ci95_R": [
+      -0.903,
+      1.113
+     ],
+     "win_rate_pct": 21.7
+    },
+    "todo": {
+     "trades": 33,
+     "expectancy_R": -0.2242,
+     "ci95_R": [
+      -0.9517,
+      0.633
+     ],
+     "win_rate_pct": 21.2
+    },
+    "replica_2011_2014": {
+     "trades": 14,
+     "expectancy_R": 0.6738,
+     "ci95_R": [
+      -0.4835,
+      1.8653
+     ],
+     "win_rate_pct": 42.9
+    }
+   },
+   "universo_completo": {
+    "S1": {
+     "trades": 159,
+     "expectancy_R": 0.5095,
+     "ci95_R": [
+      0.1737,
+      0.8444
+     ],
+     "win_rate_pct": 40.3
+    },
+    "S2": {
+     "trades": 112,
+     "expectancy_R": 0.2774,
+     "ci95_R": [
+      -0.1351,
+      0.7095
+     ],
+     "win_rate_pct": 33.0
+    },
+    "todo": {
+     "trades": 271,
+     "expectancy_R": 0.4136,
+     "ci95_R": [
+      0.1476,
+      0.6774
+     ],
+     "win_rate_pct": 37.3
+    },
+    "replica_2011_2014": {
+     "trades": 110,
+     "expectancy_R": 0.7037,
+     "ci95_R": [
+      0.2904,
+      1.117
+     ],
+     "win_rate_pct": 41.8
+    }
+   },
+   "vs_placebo_ic95": {
+    "dif_R": -0.4174,
+    "ic95": [
+     -1.1598,
+     0.4384
+    ]
+   },
+   "vs_universo_completo_ic95": {
+    "dif_R": -0.6378,
+    "ic95": [
+     -1.3491,
+     0.1212
+    ]
+   },
+   "ic_R_nivel_bonferroni": [
+    -1.1289,
+    0.9731
+   ],
+   "criterios": {
+    "G1": false,
+    "G2": false,
+    "G3": false,
+    "G4": false,
+    "G5": true,
+    "candidato": false,
+    "el_crecimiento_ayuda": false
+   }
+  },
+  "H21_luk": {
+   "crecimiento": {
+    "N_senales": 9382,
+    "ventanas": {
+     "S1_2015_2020": {
+      "operaciones": {
+       "n": 1165,
+       "R_medio": 0.0773,
+       "ganadoras_pct": 34.5,
+       "ret_medio_pct": 0.327,
+       "dias_medios": 7.0,
+       "exceso_spy_medio_pct": -0.018
+      },
+      "placebo_mediana_R": -0.0353,
+      "R_ic": {
+       "media": 0.0773,
+       "ic95": [
+        -0.0209,
+        0.1892
+       ]
+      },
+      "exceso_spy_ic": {
+       "media": -0.0183,
+       "ic95": [
+        -0.304,
+        0.2751
+       ]
+      },
+      "vs_placebo": {
+       "dif_R": 0.1073,
+       "ic95": [
+        0.0288,
+        0.1972
+       ]
+      }
+     },
+     "S2_2021_2026": {
+      "operaciones": {
+       "n": 2280,
+       "R_medio": -0.0689,
+       "ganadoras_pct": 31.6,
+       "ret_medio_pct": -0.2,
+       "dias_medios": 6.0,
+       "exceso_spy_medio_pct": -0.251
+      },
+      "placebo_mediana_R": -0.0361,
+      "R_ic": {
+       "media": -0.0689,
+       "ic95": [
+        -0.1542,
+        0.0198
+       ]
+      },
+      "exceso_spy_ic": {
+       "media": -0.2508,
+       "ic95": [
+        -0.4791,
+        -0.0092
+       ]
+      },
+      "vs_placebo": {
+       "dif_R": -0.0338,
+       "ic95": [
+        -0.0982,
+        0.0273
+       ]
+      }
+     },
+     "todo_2015_2026": {
+      "operaciones": {
+       "n": 3445,
+       "R_medio": -0.0194,
+       "ganadoras_pct": 32.6,
+       "ret_medio_pct": -0.022,
+       "dias_medios": 6.3,
+       "exceso_spy_medio_pct": -0.172
+      },
+      "placebo_mediana_R": -0.0347,
+      "R_ic": {
+       "media": -0.0194,
+       "ic95": [
+        -0.089,
+        0.0507
+       ]
+      },
+      "exceso_spy_ic": {
+       "media": -0.1721,
+       "ic95": [
+        -0.3568,
+        0.0175
+       ]
+      },
+      "vs_placebo": {
+       "dif_R": 0.0139,
+       "ic95": [
+        -0.0371,
+        0.0655
+       ]
+      }
+     },
+     "replica_2011_2014": {
+      "operaciones": {
+       "n": 890,
+       "R_medio": -0.0707,
+       "ganadoras_pct": 29.9,
+       "ret_medio_pct": -0.277,
+       "dias_medios": 6.2,
+       "exceso_spy_medio_pct": -0.434
+      },
+      "placebo_mediana_R": -0.115,
+      "R_ic": {
+       "media": -0.0707,
+       "ic95": [
+        -0.1671,
+        0.0326
+       ]
+      },
+      "exceso_spy_ic": {
+       "media": -0.4345,
+       "ic95": [
+        -0.65,
+        -0.2297
+       ]
+      },
+      "vs_placebo": {
+       "dif_R": 0.0407,
+       "ic95": [
+        -0.0289,
+        0.1089
+       ]
+      }
+     }
+    },
+    "criterios": {
+     "A1": false,
+     "A2": false,
+     "A3": false,
+     "A4": false,
+     "A5": false,
+     "candidata": false
+    }
+   },
+   "universo_completo_R_medio": -0.0307,
+   "universo_completo_n": 22728
+  }
+ }
+}
