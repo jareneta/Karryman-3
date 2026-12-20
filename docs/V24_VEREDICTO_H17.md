@@ -1,5 +1,7 @@
 # Veredicto H17 · fundamentales buenos y éxito de la acción
 
+> **Actualización 2026-12-21 (enmienda 2 del registro).** Se corrigieron dos errores de datos (acciones medias derivadas por resta en el 4.º trimestre; BPA y acciones sin convertir a unidades actuales tras splits) y H17 se repitió: run **50638737835** (`results/v24/v24_fundamentales_50638737835.json`). **La conclusión no cambia**: exceso mensual de Q5 sobre el universo +0,003 % (IC 99,7 %: −0,29 % a +0,25 %); IC medio +0,0066; Q5 11,7 % anual frente a 11,5 % del universo y 13,75 % de SPY; 2015-2020 exceso +0,06 %/mes y 2021-2026 −0,06 %/mes; p de permutación 0,999. El criterio de dilución, antes −0,13 %/mes, queda en +0,006 %/mes (sin efecto). Las cifras de abajo son las del primer run (superado); la tendencia es la misma.
+
 Run 50628291134 (commit 027d874); `results/v24/v24_fundamentales_50628291134.json`; registro `docs/V24_H17_FUNDAMENTALES.md` (+ enmienda 1 sobre empates, antes de ejecutar). Periodo 2015-01 a 2026-10, 141 rebalanceos mensuales, neto de costes.
 
 ## Resultado: **no hay evidencia** de que los buenos fundamentales predigan el éxito (F1, F2 y F3 fallan)
