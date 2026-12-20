@@ -15,6 +15,7 @@ import v24_regimen as rg
 from sic_coverage import base_ticker
 
 N = 10
+MAX_CAP = 1.0e13
 FEE = 0.001
 WINS = [('2011_2014', ('2011-01-01', '2014-12-31')), ('2015_2020', rg.S1), ('2021_2026', rg.S2), ('todo', ('2011-01-01', rg.END_2015))]
 
@@ -60,6 +61,7 @@ def run(close, raw, member, spy, fund):
     rawp = raw.reindex(columns=cols).reindex(sig, method='ffill', tolerance=pd.Timedelta(days=5))
     mem = member.reindex(index=sig, columns=cols).fillna(False).astype(bool)
     cap = (rawp * sh).where(mem & close.reindex(sig).notna())
+    cap = cap.where(cap <= MAX_CAP)                                  # capitalización imposible (> 10 billones) = dato erróneo
     fwd, keep = fu.forward_returns(close, list(sig))
     cap, mem = cap.reindex(fwd.index), mem.reindex(fwd.index)
     spy_r = pd.Series({d: spy.iloc[min(spy.index.get_loc(x), len(spy) - 1)] / spy.iloc[spy.index.get_loc(e)] - 1 for d, e, x in keep})

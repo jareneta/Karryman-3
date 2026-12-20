@@ -175,10 +175,33 @@ def _flows(js, tags, unit):
     return merged
 
 
+def _shares(js, tags, unit):
+    """Acciones medias ponderadas por trimestre SIN restas: el valor del trimestre (75-105 días) y, si no existe, el anual (350-380 días)
+    asignado a su fecha de cierre. (Restar anual - 9 meses, válido para flujos de caja, no tiene sentido para medias de acciones.)"""
+    gaap = js.get('facts', {}).get('us-gaap', {})
+    merged = {}
+    for tag in tags:
+        ent = gaap.get(tag, {}).get('units', {}).get(unit)
+        if not ent:
+            continue
+        q, fy = {}, {}
+        for e in ent:
+            s, en, f, v = e.get('start'), e.get('end'), e.get('filed'), e.get('val')
+            if not (s and en and f) or v is None:
+                continue
+            days = (_d(en) - _d(s)).days
+            tgt = q if 75 <= days <= 105 else (fy if 350 <= days <= 380 else None)
+            if tgt is not None and (en not in tgt or f < tgt[en][0]):
+                tgt[en] = (f, float(v))
+        for en, fv in {**fy, **q}.items():
+            merged.setdefault(en, fv)
+    return merged
+
+
 def parse_companyfacts(js):
     flows = {'rev': _flows(js, REV_TAGS, 'USD'), 'eps': _flows(js, EPS_TAGS, 'USD/shares')}
     for k, (tags, unit) in FLOW_TAGS.items():
-        flows[k] = _flows(js, tags, unit)
+        flows[k] = _shares(js, tags, unit) if k == 'sh' else _flows(js, tags, unit)
     inst = {k: _instants(js, tags, unit) for k, (tags, unit) in INSTANT_TAGS.items()}
     ends = sorted(set().union(*[set(v) for v in flows.values()]))
     rows = []
