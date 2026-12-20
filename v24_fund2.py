@@ -212,14 +212,17 @@ def run(close, raw, member, spy, fund, level_k=K, n_perm=N_PERM):
     return out
 
 
-def load_splits(path):
-    """{ticker: [(fecha, razón)]} con la razón de cada split (4.0 = 4 por 1; 0.1 = contrasplit 1 por 10)."""
-    d = pd.read_parquet(path, columns=['date', 'ticker', 'stock_splits'])
+def splits_from_frame(d):
+    """{ticker: [(fecha, razón)]} a partir de un DataFrame con date, ticker, stock_splits (4.0 = 4 por 1; 0.1 = contrasplit 1 por 10)."""
     d = d[d['stock_splits'].notna() & (d['stock_splits'] > 0) & (d['stock_splits'] != 1)]
     out = {}
-    for t, dt, r in d.sort_values('date').itertuples(index=False):
+    for dt, t, r in d.sort_values('date')[['date', 'ticker', 'stock_splits']].itertuples(index=False):
         out.setdefault(t, []).append((pd.Timestamp(dt), float(r)))
     return out
+
+
+def load_splits(path):
+    return splits_from_frame(pd.read_parquet(path, columns=['date', 'ticker', 'stock_splits']))
 
 
 def split_after(splits, date):

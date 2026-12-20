@@ -109,3 +109,13 @@ class Splits(unittest.TestCase):
     def test_sin_splits_no_cambia(self):
         rows = [{'end': '2019-12-31', 'eps': 2.0, 'eps_filed': '2020-02-01'}]
         self.assertEqual(f2.adjust_rows(rows, None), rows)
+
+
+class CargaSplits(unittest.TestCase):
+    def test_splits_desde_dataframe(self):
+        d = pd.DataFrame({'date': pd.to_datetime(['2014-06-09', '2020-08-31', '2020-09-01', '2011-05-06']), 'ticker': ['AAPL', 'AAPL', 'AAPL', 'C'],
+                          'stock_splits': [7.0, 4.0, 0.0, 0.1]})
+        s = f2.splits_from_frame(d)
+        self.assertEqual(s['AAPL'], [(pd.Timestamp('2014-06-09'), 7.0), (pd.Timestamp('2020-08-31'), 4.0)])
+        self.assertEqual(s['C'], [(pd.Timestamp('2011-05-06'), 0.1)])
+        self.assertAlmostEqual(f2.split_after(s['AAPL'], '2013-01-01'), 28.0)
