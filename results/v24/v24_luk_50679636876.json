@@ -1,0 +1,173 @@
+{
+ "commit": "57b0a16cf7886b18ab78f0a7bb9ec631f7d7a45d",
+ "registro": "docs/V24_H21_MARTIN_LUK.md",
+ "datos": {
+  "tag": "snapshot-2026-11",
+  "sha256": {
+   "prices.parquet": "7b58eeafc855a502469fc5090eb703f76516172deebe13d51609fd6eb2c5f3f5",
+   "membership_intervals.parquet": "1e22ffca5e15d52872912413c55e64ead85bbb835e2148f5bbaaf84f33ea7cd0"
+  }
+ },
+ "universo": {
+  "filas_precios_usadas": 2966788,
+  "series": 844,
+  "por_fuente": {
+   "yahoo": 2499966,
+   "tiingo": 352842,
+   "wiki": 85130,
+   "crsp": 21233,
+   "kaggle": 4264,
+   "kaggle-splice": 1870,
+   "archive-tsaustin": 1178,
+   "archive-patch": 157,
+   "crsp-patch": 130,
+   "nasdaq-patch": 9,
+   "wiki-patch": 5,
+   "tiingo-patch": 4
+  },
+  "miembros_con_precio_por_dia": {
+   "media": 502.8,
+   "min": 499,
+   "max": 509
+  }
+ },
+ "N_senales": 70533,
+ "ventanas": {
+  "S1_2015_2020": {
+   "operaciones": {
+    "n": 11864,
+    "R_medio": -0.0133,
+    "ganadoras_pct": 32.0,
+    "ret_medio_pct": -0.015,
+    "dias_medios": 6.7,
+    "exceso_spy_medio_pct": -0.26
+   },
+   "placebo_mediana_R": -0.0496,
+   "R_ic": {
+    "media": -0.0133,
+    "ic95": [
+     -0.0757,
+     0.0557
+    ]
+   },
+   "exceso_spy_ic": {
+    "media": -0.2596,
+    "ic95": [
+     -0.4067,
+     -0.1063
+    ]
+   },
+   "vs_placebo": {
+    "dif_R": 0.0373,
+    "ic95": [
+     0.0074,
+     0.0694
+    ]
+   }
+  },
+  "S2_2021_2026": {
+   "operaciones": {
+    "n": 10864,
+    "R_medio": -0.0497,
+    "ganadoras_pct": 31.0,
+    "ret_medio_pct": -0.152,
+    "dias_medios": 6.1,
+    "exceso_spy_medio_pct": -0.275
+   },
+   "placebo_mediana_R": -0.0598,
+   "R_ic": {
+    "media": -0.0497,
+    "ic95": [
+     -0.1067,
+     0.0105
+    ]
+   },
+   "exceso_spy_ic": {
+    "media": -0.2747,
+    "ic95": [
+     -0.4717,
+     -0.0522
+    ]
+   },
+   "vs_placebo": {
+    "dif_R": 0.0074,
+    "ic95": [
+     -0.0262,
+     0.0414
+    ]
+   }
+  },
+  "todo_2015_2026": {
+   "operaciones": {
+    "n": 22728,
+    "R_medio": -0.0307,
+    "ganadoras_pct": 31.5,
+    "ret_medio_pct": -0.081,
+    "dias_medios": 6.5,
+    "exceso_spy_medio_pct": -0.267
+   },
+   "placebo_mediana_R": -0.0528,
+   "R_ic": {
+    "media": -0.0307,
+    "ic95": [
+     -0.0735,
+     0.0138
+    ]
+   },
+   "exceso_spy_ic": {
+    "media": -0.2668,
+    "ic95": [
+     -0.3909,
+     -0.1388
+    ]
+   },
+   "vs_placebo": {
+    "dif_R": 0.023,
+    "ic95": [
+     0.0001,
+     0.0466
+    ]
+   }
+  },
+  "replica_2011_2014": {
+   "operaciones": {
+    "n": 7638,
+    "R_medio": -0.0517,
+    "ganadoras_pct": 31.8,
+    "ret_medio_pct": -0.161,
+    "dias_medios": 6.4,
+    "exceso_spy_medio_pct": -0.324
+   },
+   "placebo_mediana_R": -0.0958,
+   "R_ic": {
+    "media": -0.0517,
+    "ic95": [
+     -0.1217,
+     0.0169
+    ]
+   },
+   "exceso_spy_ic": {
+    "media": -0.3235,
+    "ic95": [
+     -0.4473,
+     -0.1949
+    ]
+   },
+   "vs_placebo": {
+    "dif_R": 0.0447,
+    "ic95": [
+     0.007,
+     0.084
+    ]
+   }
+  }
+ },
+ "criterios": {
+  "A1": false,
+  "A2": false,
+  "A3": true,
+  "A4": false,
+  "A5": false,
+  "candidata": false
+ }
+}
