@@ -119,3 +119,14 @@ class CargaSplits(unittest.TestCase):
         self.assertEqual(s['AAPL'], [(pd.Timestamp('2014-06-09'), 7.0), (pd.Timestamp('2020-08-31'), 4.0)])
         self.assertEqual(s['C'], [(pd.Timestamp('2011-05-06'), 0.1)])
         self.assertAlmostEqual(f2.split_after(s['AAPL'], '2013-01-01'), 28.0)
+
+
+class SharesDaily(unittest.TestCase):
+    def test_vigente_desde_dia_habil_siguiente_y_caduca(self):
+        rows = [{'end': '2019-12-31', 'sh': 100.0, 'sh_filed': '2020-02-03'}, {'end': '2020-03-31', 'sh': 110.0, 'sh_filed': '2020-05-04'}]
+        idx = pd.DatetimeIndex(['2020-02-03', '2020-02-04', '2020-05-05', '2021-03-01'])
+        v = f2.shares_daily(rows, idx)
+        self.assertTrue(np.isnan(v.iloc[0]))
+        self.assertEqual(float(v.iloc[1]), 100.0)
+        self.assertEqual(float(v.iloc[2]), 110.0)
+        self.assertTrue(np.isnan(v.iloc[3]))

@@ -72,6 +72,19 @@ def ttm_daily(rows, index, stale=TTM_STALE):
     return d
 
 
+def shares_daily(rows, index, stale=TTM_STALE):
+    """Acciones medias diluidas vigentes (último trimestre presentado, desde el día hábil siguiente), sin exigir cuatro trimestres completos."""
+    pts = [(pd.Timestamp(r['sh_filed']) + pd.offsets.BDay(1), float(r['sh'])) for r in rows
+           if r.get('sh') is not None and r.get('sh_filed') and r['sh'] == r['sh'] and r['sh'] > 0]
+    if not pts:
+        return pd.Series(np.nan, index=index)
+    t = pd.Series(dict(sorted(pts))).groupby(level=0).last()
+    v = t.reindex(index, method='ffill')
+    last = pd.Series(t.index, index=t.index).reindex(index, method='ffill')
+    age = (pd.Series(index, index=index) - last).dt.days
+    return v.where((age <= stale).fillna(False).to_numpy(bool))
+
+
 def variables(ttm, raw):
     """ttm: dict nombre -> DataFrame (fechas x acciones); raw: cierre sin ajustar en las mismas fechas."""
     cap = raw * ttm['sh']

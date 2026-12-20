@@ -49,7 +49,7 @@ def metrics(r, spy):
     return st
 
 
-def run(close, raw, member, spy, fund):
+def run(close, raw, member, spy, fund, volume=None):
     sig = fu.month_ends(close.index[close.index >= '2010-11-01'])
     sig = sig[(sig >= pd.Timestamp('2010-12-31')) & (sig <= pd.Timestamp(rg.END_2015))]
     cols = list(close.columns)
@@ -57,7 +57,7 @@ def run(close, raw, member, spy, fund):
     for c in cols:
         rows = (fund.get(c) or fund.get(base_ticker(c)) or {}).get('rows')
         if rows:
-            sh[c] = f2.ttm_daily(rows, sig)['sh'].to_numpy()
+            sh[c] = f2.shares_daily(rows, sig).to_numpy()
     rawp = raw.reindex(columns=cols).reindex(sig, method='ffill', tolerance=pd.Timedelta(days=5))
     mem = member.reindex(index=sig, columns=cols).fillna(False).astype(bool)
     cap = (rawp * sh).where(mem & close.reindex(sig).notna())
@@ -80,6 +80,14 @@ def run(close, raw, member, spy, fund):
         t = cap.index[cap.index.get_indexer([pd.Timestamp(d)], method='nearest')[0]]
         sample[str(t.date())] = [f'{c} ({cap.loc[t, c] / 1e9:.0f} mil M$)' for c in cap.loc[t].nlargest(N).index]
     out['top10_en_fechas_de_muestra'] = sample
+    if volume is not None:
+        dv = (close * volume).where(member.reindex(index=close.index, columns=close.columns).fillna(False)).rolling(20, min_periods=10).mean().reindex(sig).reindex(fwd.index)
+        miss = {}
+        for d in sample:
+            tt = pd.Timestamp(d)
+            big = dv.loc[tt].nlargest(20).index
+            miss[d] = [c for c in big if pd.isna(cap.loc[tt, c])][:12]
+        out['diagnostico_grandes_por_volumen_sin_capitalizacion'] = miss
     return out
 
 
@@ -98,7 +106,7 @@ def main():
     splits = f2.load_splits(paths['prices.parquet'])
     fund = f2.fund_by_label(fund, list(close.columns), splits)
     out = {'commit': os.environ.get('GITHUB_SHA'), 'registro': 'docs/V24_TOP10_REPLICA.md', 'datos': {'tag': a.tag, 'sha256': sha}, 'universo': info}
-    out.update(run(close, raw, member, bench.reindex(close.index).ffill(), fund))
+    out.update(run(close, raw, member, bench.reindex(close.index).ffill(), fund, p['volume']))
     out['splits_verificacion'] = {k: [(str(d.date()), r) for d, r in splits.get(k, []) if d >= pd.Timestamp('2009-01-01')] for k in ('AAPL', 'C', 'GE', 'NVDA', 'TSLA', 'GOOGL')}
     print('RESUMEN_TOP10 ' + json.dumps(out, default=float), flush=True)
     os.makedirs(os.path.dirname(a.output) or '.', exist_ok=True)
