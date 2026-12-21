@@ -72,3 +72,6 @@ observadas). Campos: open/high/low/close/volume, versiones ajustadas (`adj*`), `
 - **Consecuencia:** descargar un universo de miles de acciones con la capa gratuita llevaría días de peticiones espaciadas (p. ej. 2.000 series ≈ 40 horas a 50/hora). Opciones: plan de pago,
   muestra reducida (cientos de acciones) repartida en varias horas, o descarga paulatina guardada en un almacenamiento privado del usuario (los términos de Tiingo restringen la redistribución,
   por lo que los precios no deben guardarse en este repositorio público ni en artefactos).
+
+## 6. Cobertura SEC de las acciones de Tiingo (2026-12-21; `results/v24/v24_cobertura_sec_50778986107.json`)
+De 11.813 acciones ordinarias de la lista de Tiingo, **93,1 % de las activas tiene CIK** en `company_tickers.json` de la SEC, pero **solo 9,0 % de las inactivas** (entre 2 % y 11 % por año de baja desde 2010). El fichero de la SEC solo recoge tickers actuales. Consecuencia: con datos gratuitos **no se puede clasificar por fundamentales (p. ej. "crecimiento") a las deslistadas**; un universo de crecimiento basado en la SEC reintroduciría el sesgo de supervivencia. Límites gratuitos de Tiingo según su web: 50 peticiones/hora, 1.000/día, 1 GB/mes de ancho de banda (la web no se ha podido verificar en la página de precios).
