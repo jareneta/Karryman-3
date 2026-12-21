@@ -7,7 +7,7 @@ on:
         required: false
         default: 'legacy'
       mode:
-        description: 'backtest | fuentes | tests | hipotesis | replica_h2 | tiingo | tiingo_limites | h5 | h6 | h7 | h7_explor | h8 | sic | h9b | h10 | h11 | h12 | h13 | h14 | snapshot | escaneo | dip_tipos | dip_hoy | h15 | h16 | mercado_hoy | dip_burbujas | fng_descarga | h17 | h18_h19 | top10 | barrido_param | h20 | h21 | h22'
+        description: 'backtest | fuentes | tests | hipotesis | replica_h2 | tiingo | tiingo_limites | h5 | h6 | h7 | h7_explor | h8 | sic | h9b | h10 | h11 | h12 | h13 | h14 | snapshot | escaneo | dip_tipos | dip_hoy | h15 | h16 | mercado_hoy | dip_burbujas | fng_descarga | h17 | h18_h19 | top10 | barrido_param | h20 | h21 | h22 | cobertura_sec'
         required: false
         default: 'backtest'
       symbols:
@@ -152,6 +152,11 @@ jobs:
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python v24_growth.py --output data/v24_growth.json
+      - name: Cobertura SEC de las acciones de Tiingo (activas y deslistadas)
+        if: ${{ inputs.mode == 'cobertura_sec' }}
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python v24_cobertura_sec.py data/v24_cobertura_sec.json
       - name: Contraste de H12, S&P 500 2x con filtro de tendencia (prueba final bloqueada)
         if: ${{ inputs.mode == 'h12' }}
         run: python v24_lev.py --output data/v24_lev.json
