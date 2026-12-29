@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_utc": "2026-12-26T03:25:52.376817+00:00",
+ "generated_utc": "2026-12-29T05:00:14.135099+00:00",
  "setups_generated_utc": "2026-11-06T11:34:57.179545+00:00",
  "source": "Yahoo Finance OHLCV vía yfinance (no oficial, puede tener retraso)",
  "rules": {
@@ -9,13 +9,15 @@
   "risk": "1% por operación, 6% riesgo total, 20% peso máximo (editable en la app)"
  },
  "partial_r": 4.0,
- "entries_count": 32,
- "earnings_known_count": 32,
+ "entries_count": 31,
+ "earnings_known_count": 31,
  "earnings_recent_count": 0,
  "activated_count": 0,
- "quotes_count": 38,
+ "quotes_count": 37,
  "tracked_missing": [],
- "errors": [],
+ "errors": [
+  "LFST: sin datos"
+ ],
  "broker_connected": false,
  "orders_enabled": false,
  "funnel": {
@@ -1012,21 +1014,21 @@
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 486.12,
+   "last_session": "2026-12-28",
+   "close": 485.06,
    "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 492.17 (1.2% más arriba) con volumen >= 1.4x",
+   "status_reason": "Falta un cierre sobre 492.17 (1.4% más arriba) con volumen >= 1.4x",
    "pivot": 492.17,
    "entry_reference": 492.17,
    "max_entry_price": 516.78,
-   "stop_reference": 453.45,
-   "risk_per_share": 38.72,
-   "risk_pct": 7.87,
-   "target_1r": 530.89,
-   "target_2r": 569.61,
+   "stop_reference": 454.63,
+   "risk_per_share": 37.54,
+   "risk_pct": 7.63,
+   "target_1r": 529.71,
+   "target_2r": 567.25,
    "partial_r": 4.0,
-   "target_partial": 647.05,
-   "distance_to_pivot_pct": 1.23,
+   "target_partial": 642.33,
+   "distance_to_pivot_pct": 1.44,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1036,7 +1038,7 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-10",
    "last_earnings_date": "2026-11-03",
-   "days_to_earnings": 46,
+   "days_to_earnings": 43,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1047,10 +1049,10 @@
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 304.43,
+   "last_session": "2026-12-28",
+   "close": 303.62,
    "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 310.84 (2.1% más arriba) con volumen >= 1.4x",
+   "status_reason": "Falta un cierre sobre 310.84 (2.3% más arriba) con volumen >= 1.4x",
    "pivot": 310.84,
    "entry_reference": 310.84,
    "max_entry_price": 326.38,
@@ -1061,7 +1063,7 @@
    "target_2r": 355.88,
    "partial_r": 4.0,
    "target_partial": 400.92,
-   "distance_to_pivot_pct": 2.06,
+   "distance_to_pivot_pct": 2.32,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1071,112 +1073,7 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-04",
    "last_earnings_date": "2026-10-28",
-   "days_to_earnings": 40,
-   "blockers": [],
-   "actionable": false,
-   "warnings": [],
-   "order_enabled": false
-  },
-  {
-   "ticker": "EW",
-   "setup": "ROTURA_BASE",
-   "entry_kind": "BASE",
-   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 106.12,
-   "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 108.94 (2.6% más arriba) con volumen >= 1.4x",
-   "pivot": 108.94,
-   "entry_reference": 108.94,
-   "max_entry_price": 114.39,
-   "stop_reference": 104.0,
-   "risk_per_share": 4.94,
-   "risk_pct": 4.53,
-   "target_1r": 113.88,
-   "target_2r": 118.82,
-   "partial_r": 4.0,
-   "target_partial": 128.7,
-   "distance_to_pivot_pct": 2.59,
-   "criteria": {
-    "tendencia": true,
-    "cerca_maximos": true,
-    "fuerza_vs_spy": true,
-    "fundamentales": true
-   },
-   "meets_criteria": true,
-   "next_earnings_date": "2027-02-09",
-   "last_earnings_date": "2026-11-04",
-   "days_to_earnings": 45,
-   "blockers": [],
-   "actionable": false,
-   "warnings": [],
-   "order_enabled": false
-  },
-  {
-   "ticker": "LFST",
-   "setup": "TENDENCIA",
-   "entry_kind": "BASE",
-   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 14.85,
-   "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 15.36 (3.3% más arriba) con volumen >= 1.4x",
-   "pivot": 15.36,
-   "entry_reference": 15.36,
-   "max_entry_price": 16.13,
-   "stop_reference": 14.16,
-   "risk_per_share": 1.2,
-   "risk_pct": 7.81,
-   "target_1r": 16.56,
-   "target_2r": 17.76,
-   "partial_r": 4.0,
-   "target_partial": 20.16,
-   "distance_to_pivot_pct": 3.32,
-   "criteria": {
-    "tendencia": true,
-    "cerca_maximos": true,
-    "fuerza_vs_spy": true,
-    "fundamentales": true
-   },
-   "meets_criteria": true,
-   "next_earnings_date": "2027-02-25",
-   "last_earnings_date": "2026-11-05",
-   "days_to_earnings": 61,
-   "blockers": [],
-   "actionable": false,
-   "warnings": [],
-   "order_enabled": false
-  },
-  {
-   "ticker": "APPN",
-   "setup": "PULLBACK_FORMACION",
-   "entry_kind": "BASE",
-   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 56.74,
-   "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 58.76 (3.4% más arriba) con volumen >= 1.4x",
-   "pivot": 58.76,
-   "entry_reference": 58.76,
-   "max_entry_price": 61.7,
-   "stop_reference": 52.64,
-   "risk_per_share": 6.12,
-   "risk_pct": 10.42,
-   "target_1r": 64.88,
-   "target_2r": 71.0,
-   "partial_r": 4.0,
-   "target_partial": 83.24,
-   "distance_to_pivot_pct": 3.44,
-   "criteria": {
-    "tendencia": true,
-    "cerca_maximos": true,
-    "fuerza_vs_spy": true,
-    "fundamentales": true
-   },
-   "meets_criteria": true,
-   "next_earnings_date": "2027-02-18",
-   "last_earnings_date": "2026-11-05",
-   "days_to_earnings": 54,
+   "days_to_earnings": 37,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1187,10 +1084,10 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 23.33,
+   "last_session": "2026-12-28",
+   "close": 23.72,
    "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 24.30 (4.0% más arriba) con volumen >= 1.4x",
+   "status_reason": "Falta un cierre sobre 24.30 (2.4% más arriba) con volumen >= 1.4x",
    "pivot": 24.3,
    "entry_reference": 24.3,
    "max_entry_price": 25.51,
@@ -1201,7 +1098,7 @@
    "target_2r": 29.44,
    "partial_r": 4.0,
    "target_partial": 34.58,
-   "distance_to_pivot_pct": 3.99,
+   "distance_to_pivot_pct": 2.39,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1211,67 +1108,32 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-10",
    "last_earnings_date": "2026-10-28",
-   "days_to_earnings": 46,
+   "days_to_earnings": 43,
    "blockers": [],
    "actionable": false,
    "warnings": [],
    "order_enabled": false
   },
   {
-   "ticker": "KNSA",
-   "setup": "TENDENCIA",
-   "entry_kind": "BASE",
-   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 105.38,
-   "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 111.38 (5.4% más arriba) con volumen >= 1.4x",
-   "pivot": 111.38,
-   "entry_reference": 111.38,
-   "max_entry_price": 116.94,
-   "stop_reference": 100.0,
-   "risk_per_share": 11.38,
-   "risk_pct": 10.21,
-   "target_1r": 122.75,
-   "target_2r": 134.13,
-   "partial_r": 4.0,
-   "target_partial": 156.88,
-   "distance_to_pivot_pct": 5.38,
-   "criteria": {
-    "tendencia": true,
-    "cerca_maximos": true,
-    "fuerza_vs_spy": true,
-    "fundamentales": true
-   },
-   "meets_criteria": true,
-   "next_earnings_date": "2027-02-23",
-   "last_earnings_date": "2026-10-27",
-   "days_to_earnings": 59,
-   "blockers": [],
-   "actionable": false,
-   "warnings": [],
-   "order_enabled": false
-  },
-  {
-   "ticker": "BTSG",
+   "ticker": "APPN",
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 69.23,
+   "last_session": "2026-12-28",
+   "close": 57.1,
    "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 73.35 (5.6% más arriba) con volumen >= 1.4x",
-   "pivot": 73.35,
-   "entry_reference": 73.35,
-   "max_entry_price": 77.02,
-   "stop_reference": 64.75,
-   "risk_per_share": 8.6,
-   "risk_pct": 11.72,
-   "target_1r": 81.95,
-   "target_2r": 90.55,
+   "status_reason": "Falta un cierre sobre 58.76 (2.8% más arriba) con volumen >= 1.4x",
+   "pivot": 58.76,
+   "entry_reference": 58.76,
+   "max_entry_price": 61.7,
+   "stop_reference": 52.64,
+   "risk_per_share": 6.12,
+   "risk_pct": 10.42,
+   "target_1r": 64.88,
+   "target_2r": 71.0,
    "partial_r": 4.0,
-   "target_partial": 107.75,
-   "distance_to_pivot_pct": 5.62,
+   "target_partial": 83.24,
+   "distance_to_pivot_pct": 2.83,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1279,79 +1141,9 @@
     "fundamentales": true
    },
    "meets_criteria": true,
-   "next_earnings_date": "2027-02-26",
-   "last_earnings_date": "2026-10-30",
-   "days_to_earnings": 62,
-   "blockers": [],
-   "actionable": false,
-   "warnings": [],
-   "order_enabled": false
-  },
-  {
-   "ticker": "TBBB",
-   "setup": "PULLBACK_FORMACION",
-   "entry_kind": "BASE",
-   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 64.33,
-   "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 70.26 (8.4% más arriba) con volumen >= 1.4x",
-   "pivot": 70.26,
-   "entry_reference": 70.26,
-   "max_entry_price": 73.77,
-   "stop_reference": 62.91,
-   "risk_per_share": 7.35,
-   "risk_pct": 10.46,
-   "target_1r": 77.61,
-   "target_2r": 84.96,
-   "partial_r": 4.0,
-   "target_partial": 99.66,
-   "distance_to_pivot_pct": 8.44,
-   "criteria": {
-    "tendencia": true,
-    "cerca_maximos": true,
-    "fuerza_vs_spy": true,
-    "fundamentales": true
-   },
-   "meets_criteria": true,
-   "next_earnings_date": "2027-03-10",
-   "last_earnings_date": "2026-11-02",
-   "days_to_earnings": 74,
-   "blockers": [],
-   "actionable": false,
-   "warnings": [],
-   "order_enabled": false
-  },
-  {
-   "ticker": "SWIM",
-   "setup": "TENDENCIA",
-   "entry_kind": "BASE",
-   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 8.66,
-   "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 9.58 (9.6% más arriba) con volumen >= 1.4x",
-   "pivot": 9.58,
-   "entry_reference": 9.58,
-   "max_entry_price": 10.06,
-   "stop_reference": 8.45,
-   "risk_per_share": 1.13,
-   "risk_pct": 11.8,
-   "target_1r": 10.71,
-   "target_2r": 11.84,
-   "partial_r": 4.0,
-   "target_partial": 14.1,
-   "distance_to_pivot_pct": 9.6,
-   "criteria": {
-    "tendencia": true,
-    "cerca_maximos": true,
-    "fuerza_vs_spy": true,
-    "fundamentales": true
-   },
-   "meets_criteria": true,
-   "next_earnings_date": "2027-03-09",
-   "last_earnings_date": "2026-11-03",
-   "days_to_earnings": 73,
+   "next_earnings_date": "2027-02-18",
+   "last_earnings_date": "2026-11-05",
+   "days_to_earnings": 51,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1362,21 +1154,21 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 19.0,
-   "entry_status": "RIESGO_ALTO",
-   "status_reason": "Stop 17.06 a un 13.0% de la entrada 19.60 (máximo 12%)",
+   "last_session": "2026-12-28",
+   "close": 18.97,
+   "entry_status": "ESPERANDO",
+   "status_reason": "Falta un cierre sobre 19.60 (3.2% más arriba) con volumen >= 1.4x",
    "pivot": 19.6,
    "entry_reference": 19.6,
    "max_entry_price": 20.58,
-   "stop_reference": 17.06,
-   "risk_per_share": 2.55,
-   "risk_pct": 12.98,
-   "target_1r": 22.15,
-   "target_2r": 24.69,
+   "stop_reference": 17.43,
+   "risk_per_share": 2.17,
+   "risk_pct": 11.07,
+   "target_1r": 21.77,
+   "target_2r": 23.94,
    "partial_r": 4.0,
-   "target_partial": 29.78,
-   "distance_to_pivot_pct": 3.06,
+   "target_partial": 28.28,
+   "distance_to_pivot_pct": 3.21,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1386,7 +1178,217 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-25",
    "last_earnings_date": "2026-11-05",
-   "days_to_earnings": 61,
+   "days_to_earnings": 58,
+   "blockers": [],
+   "actionable": false,
+   "warnings": [],
+   "order_enabled": false
+  },
+  {
+   "ticker": "EW",
+   "setup": "ROTURA_BASE",
+   "entry_kind": "BASE",
+   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
+   "last_session": "2026-12-28",
+   "close": 105.39,
+   "entry_status": "ESPERANDO",
+   "status_reason": "Falta un cierre sobre 108.94 (3.3% más arriba) con volumen >= 1.4x",
+   "pivot": 108.94,
+   "entry_reference": 108.94,
+   "max_entry_price": 114.39,
+   "stop_reference": 104.0,
+   "risk_per_share": 4.94,
+   "risk_pct": 4.53,
+   "target_1r": 113.88,
+   "target_2r": 118.82,
+   "partial_r": 4.0,
+   "target_partial": 128.7,
+   "distance_to_pivot_pct": 3.26,
+   "criteria": {
+    "tendencia": true,
+    "cerca_maximos": true,
+    "fuerza_vs_spy": true,
+    "fundamentales": true
+   },
+   "meets_criteria": true,
+   "next_earnings_date": "2027-02-09",
+   "last_earnings_date": "2026-11-04",
+   "days_to_earnings": 42,
+   "blockers": [],
+   "actionable": false,
+   "warnings": [],
+   "order_enabled": false
+  },
+  {
+   "ticker": "AVAH",
+   "setup": "PULLBACK_FORMACION",
+   "entry_kind": "BASE",
+   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
+   "last_session": "2026-12-28",
+   "close": 13.3,
+   "entry_status": "ESPERANDO",
+   "status_reason": "Falta un cierre sobre 13.75 (3.3% más arriba) con volumen >= 1.4x",
+   "pivot": 13.75,
+   "entry_reference": 13.75,
+   "max_entry_price": 14.44,
+   "stop_reference": 12.28,
+   "risk_per_share": 1.47,
+   "risk_pct": 10.69,
+   "target_1r": 15.22,
+   "target_2r": 16.69,
+   "partial_r": 4.0,
+   "target_partial": 19.63,
+   "distance_to_pivot_pct": 3.27,
+   "criteria": {
+    "tendencia": true,
+    "cerca_maximos": true,
+    "fuerza_vs_spy": true,
+    "fundamentales": true
+   },
+   "meets_criteria": true,
+   "next_earnings_date": "2027-03-11",
+   "last_earnings_date": "2026-11-12",
+   "days_to_earnings": 72,
+   "blockers": [],
+   "actionable": false,
+   "warnings": [],
+   "order_enabled": false
+  },
+  {
+   "ticker": "BTSG",
+   "setup": "PULLBACK_FORMACION",
+   "entry_kind": "BASE",
+   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
+   "last_session": "2026-12-28",
+   "close": 69.1,
+   "entry_status": "ESPERANDO",
+   "status_reason": "Falta un cierre sobre 72.08 (4.1% más arriba) con volumen >= 1.4x",
+   "pivot": 72.08,
+   "entry_reference": 72.08,
+   "max_entry_price": 75.68,
+   "stop_reference": 64.75,
+   "risk_per_share": 7.33,
+   "risk_pct": 10.17,
+   "target_1r": 79.41,
+   "target_2r": 86.74,
+   "partial_r": 4.0,
+   "target_partial": 101.4,
+   "distance_to_pivot_pct": 4.13,
+   "criteria": {
+    "tendencia": true,
+    "cerca_maximos": true,
+    "fuerza_vs_spy": true,
+    "fundamentales": true
+   },
+   "meets_criteria": true,
+   "next_earnings_date": "2027-02-26",
+   "last_earnings_date": "2026-10-30",
+   "days_to_earnings": 59,
+   "blockers": [],
+   "actionable": false,
+   "warnings": [],
+   "order_enabled": false
+  },
+  {
+   "ticker": "KNSA",
+   "setup": "TENDENCIA",
+   "entry_kind": "BASE",
+   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
+   "last_session": "2026-12-28",
+   "close": 103.92,
+   "entry_status": "ESPERANDO",
+   "status_reason": "Falta un cierre sobre 111.38 (6.7% más arriba) con volumen >= 1.4x",
+   "pivot": 111.38,
+   "entry_reference": 111.38,
+   "max_entry_price": 116.94,
+   "stop_reference": 102.08,
+   "risk_per_share": 9.3,
+   "risk_pct": 8.35,
+   "target_1r": 120.67,
+   "target_2r": 129.97,
+   "partial_r": 4.0,
+   "target_partial": 148.56,
+   "distance_to_pivot_pct": 6.69,
+   "criteria": {
+    "tendencia": true,
+    "cerca_maximos": true,
+    "fuerza_vs_spy": true,
+    "fundamentales": true
+   },
+   "meets_criteria": true,
+   "next_earnings_date": "2027-02-23",
+   "last_earnings_date": "2026-10-27",
+   "days_to_earnings": 56,
+   "blockers": [],
+   "actionable": false,
+   "warnings": [],
+   "order_enabled": false
+  },
+  {
+   "ticker": "TBBB",
+   "setup": "PULLBACK_FORMACION",
+   "entry_kind": "BASE",
+   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
+   "last_session": "2026-12-28",
+   "close": 64.18,
+   "entry_status": "ESPERANDO",
+   "status_reason": "Falta un cierre sobre 70.26 (8.7% más arriba) con volumen >= 1.4x",
+   "pivot": 70.26,
+   "entry_reference": 70.26,
+   "max_entry_price": 73.77,
+   "stop_reference": 62.91,
+   "risk_per_share": 7.35,
+   "risk_pct": 10.46,
+   "target_1r": 77.61,
+   "target_2r": 84.96,
+   "partial_r": 4.0,
+   "target_partial": 99.66,
+   "distance_to_pivot_pct": 8.65,
+   "criteria": {
+    "tendencia": true,
+    "cerca_maximos": true,
+    "fuerza_vs_spy": true,
+    "fundamentales": true
+   },
+   "meets_criteria": true,
+   "next_earnings_date": "2027-03-10",
+   "last_earnings_date": "2026-11-02",
+   "days_to_earnings": 71,
+   "blockers": [],
+   "actionable": false,
+   "warnings": [],
+   "order_enabled": false
+  },
+  {
+   "ticker": "SWIM",
+   "setup": "TENDENCIA",
+   "entry_kind": "BASE",
+   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
+   "last_session": "2026-12-28",
+   "close": 8.49,
+   "entry_status": "ESPERANDO",
+   "status_reason": "Falta un cierre sobre 9.58 (11.4% más arriba) con volumen >= 1.4x",
+   "pivot": 9.58,
+   "entry_reference": 9.58,
+   "max_entry_price": 10.06,
+   "stop_reference": 8.45,
+   "risk_per_share": 1.13,
+   "risk_pct": 11.8,
+   "target_1r": 10.71,
+   "target_2r": 11.84,
+   "partial_r": 4.0,
+   "target_partial": 14.1,
+   "distance_to_pivot_pct": 11.38,
+   "criteria": {
+    "tendencia": true,
+    "cerca_maximos": true,
+    "fuerza_vs_spy": true,
+    "fundamentales": true
+   },
+   "meets_criteria": true,
+   "next_earnings_date": "2027-03-09",
+   "last_earnings_date": "2026-11-03",
+   "days_to_earnings": 70,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1397,25 +1399,25 @@
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 15.62,
+   "last_session": "2026-12-28",
+   "close": 15.03,
    "trigger_close": 16.55,
    "trigger_session": "2026-12-21",
-   "sessions_since_trigger": 3,
+   "sessions_since_trigger": 4,
    "trigger_volume_ratio": 2.02,
    "entry_status": "RIESGO_ALTO",
-   "status_reason": "Stop 12.71 a un 18.6% de la entrada 15.62 (máximo 12%)",
+   "status_reason": "Stop 12.71 a un 15.4% de la entrada 15.03 (máximo 12%)",
    "pivot": 14.96,
-   "entry_reference": 15.62,
+   "entry_reference": 15.03,
    "max_entry_price": 15.71,
    "stop_reference": 12.71,
-   "risk_per_share": 2.91,
-   "risk_pct": 18.63,
-   "target_1r": 18.53,
-   "target_2r": 21.44,
+   "risk_per_share": 2.32,
+   "risk_pct": 15.44,
+   "target_1r": 17.35,
+   "target_2r": 19.67,
    "partial_r": 4.0,
-   "target_partial": 27.26,
-   "distance_to_pivot_pct": -4.41,
+   "target_partial": 24.31,
+   "distance_to_pivot_pct": -0.47,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1425,7 +1427,7 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-03-23",
    "last_earnings_date": "2026-11-09",
-   "days_to_earnings": 87,
+   "days_to_earnings": 84,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1436,8 +1438,8 @@
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 179.18,
+   "last_session": "2026-12-28",
+   "close": 181.01,
    "entry_status": "RIESGO_ALTO",
    "status_reason": "Stop 166.69 a un 13.1% de la entrada 191.89 (máximo 12%)",
    "pivot": 191.89,
@@ -1450,7 +1452,7 @@
    "target_2r": 242.29,
    "partial_r": 4.0,
    "target_partial": 292.69,
-   "distance_to_pivot_pct": 6.62,
+   "distance_to_pivot_pct": 5.67,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1460,112 +1462,7 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-04",
    "last_earnings_date": "2026-11-05",
-   "days_to_earnings": 40,
-   "blockers": [],
-   "actionable": false,
-   "warnings": [],
-   "order_enabled": false
-  },
-  {
-   "ticker": "QNST",
-   "setup": "TENDENCIA",
-   "entry_kind": "BASE",
-   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 20.99,
-   "entry_status": "RIESGO_ALTO",
-   "status_reason": "Stop 19.71 a un 12.9% de la entrada 22.64 (máximo 12%)",
-   "pivot": 22.64,
-   "entry_reference": 22.64,
-   "max_entry_price": 23.77,
-   "stop_reference": 19.71,
-   "risk_per_share": 2.93,
-   "risk_pct": 12.94,
-   "target_1r": 25.57,
-   "target_2r": 28.5,
-   "partial_r": 4.0,
-   "target_partial": 34.36,
-   "distance_to_pivot_pct": 7.29,
-   "criteria": {
-    "tendencia": true,
-    "cerca_maximos": true,
-    "fuerza_vs_spy": true,
-    "fundamentales": true
-   },
-   "meets_criteria": true,
-   "next_earnings_date": "2027-02-04",
-   "last_earnings_date": "2026-11-04",
-   "days_to_earnings": 40,
-   "blockers": [],
-   "actionable": false,
-   "warnings": [],
-   "order_enabled": false
-  },
-  {
-   "ticker": "AVAH",
-   "setup": "PULLBACK_FORMACION",
-   "entry_kind": "BASE",
-   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 13.04,
-   "entry_status": "RIESGO_ALTO",
-   "status_reason": "Stop 12.10 a un 14.7% de la entrada 14.19 (máximo 12%)",
-   "pivot": 14.19,
-   "entry_reference": 14.19,
-   "max_entry_price": 14.89,
-   "stop_reference": 12.1,
-   "risk_per_share": 2.09,
-   "risk_pct": 14.7,
-   "target_1r": 16.27,
-   "target_2r": 18.36,
-   "partial_r": 4.0,
-   "target_partial": 22.53,
-   "distance_to_pivot_pct": 8.07,
-   "criteria": {
-    "tendencia": true,
-    "cerca_maximos": true,
-    "fuerza_vs_spy": true,
-    "fundamentales": true
-   },
-   "meets_criteria": true,
-   "next_earnings_date": "2027-03-11",
-   "last_earnings_date": "2026-11-12",
-   "days_to_earnings": 75,
-   "blockers": [],
-   "actionable": false,
-   "warnings": [],
-   "order_enabled": false
-  },
-  {
-   "ticker": "TGTX",
-   "setup": "TENDENCIA",
-   "entry_kind": "BASE",
-   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 65.91,
-   "entry_status": "RIESGO_ALTO",
-   "status_reason": "Stop 61.11 a un 14.8% de la entrada 71.71 (máximo 12%)",
-   "pivot": 71.71,
-   "entry_reference": 71.71,
-   "max_entry_price": 75.3,
-   "stop_reference": 61.11,
-   "risk_per_share": 10.6,
-   "risk_pct": 14.78,
-   "target_1r": 82.31,
-   "target_2r": 92.91,
-   "partial_r": 4.0,
-   "target_partial": 114.11,
-   "distance_to_pivot_pct": 8.09,
-   "criteria": {
-    "tendencia": true,
-    "cerca_maximos": true,
-    "fuerza_vs_spy": true,
-    "fundamentales": true
-   },
-   "meets_criteria": true,
-   "next_earnings_date": "2027-03-01",
-   "last_earnings_date": "2026-11-09",
-   "days_to_earnings": 65,
+   "days_to_earnings": 37,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1576,8 +1473,8 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 10.81,
+   "last_session": "2026-12-28",
+   "close": 10.97,
    "entry_status": "RIESGO_ALTO",
    "status_reason": "Stop 9.70 a un 18.4% de la entrada 11.88 (máximo 12%)",
    "pivot": 11.88,
@@ -1590,7 +1487,7 @@
    "target_2r": 16.24,
    "partial_r": 4.0,
    "target_partial": 20.6,
-   "distance_to_pivot_pct": 9.01,
+   "distance_to_pivot_pct": 7.67,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1600,32 +1497,32 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-25",
    "last_earnings_date": "2026-11-03",
-   "days_to_earnings": 61,
+   "days_to_earnings": 58,
    "blockers": [],
    "actionable": false,
    "warnings": [],
    "order_enabled": false
   },
   {
-   "ticker": "ATRC",
-   "setup": "PULLBACK_FORMACION",
+   "ticker": "TGTX",
+   "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 60.19,
+   "last_session": "2026-12-28",
+   "close": 64.76,
    "entry_status": "RIESGO_ALTO",
-   "status_reason": "Stop 58.90 a un 12.4% de la entrada 67.23 (máximo 12%)",
-   "pivot": 67.23,
-   "entry_reference": 67.23,
-   "max_entry_price": 70.59,
-   "stop_reference": 58.9,
-   "risk_per_share": 8.33,
-   "risk_pct": 12.39,
-   "target_1r": 75.56,
-   "target_2r": 83.89,
+   "status_reason": "Stop 61.11 a un 14.8% de la entrada 71.71 (máximo 12%)",
+   "pivot": 71.71,
+   "entry_reference": 71.71,
+   "max_entry_price": 75.3,
+   "stop_reference": 61.11,
+   "risk_per_share": 10.6,
+   "risk_pct": 14.78,
+   "target_1r": 82.31,
+   "target_2r": 92.91,
    "partial_r": 4.0,
-   "target_partial": 100.55,
-   "distance_to_pivot_pct": 10.47,
+   "target_partial": 114.11,
+   "distance_to_pivot_pct": 9.69,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1633,9 +1530,44 @@
     "fundamentales": true
    },
    "meets_criteria": true,
-   "next_earnings_date": "2027-02-16",
-   "last_earnings_date": "2026-11-03",
-   "days_to_earnings": 52,
+   "next_earnings_date": "2027-03-01",
+   "last_earnings_date": "2026-11-09",
+   "days_to_earnings": 62,
+   "blockers": [],
+   "actionable": false,
+   "warnings": [],
+   "order_enabled": false
+  },
+  {
+   "ticker": "QNST",
+   "setup": "TENDENCIA",
+   "entry_kind": "BASE",
+   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
+   "last_session": "2026-12-28",
+   "close": 20.34,
+   "entry_status": "RIESGO_ALTO",
+   "status_reason": "Stop 19.71 a un 12.9% de la entrada 22.64 (máximo 12%)",
+   "pivot": 22.64,
+   "entry_reference": 22.64,
+   "max_entry_price": 23.77,
+   "stop_reference": 19.71,
+   "risk_per_share": 2.93,
+   "risk_pct": 12.94,
+   "target_1r": 25.57,
+   "target_2r": 28.5,
+   "partial_r": 4.0,
+   "target_partial": 34.36,
+   "distance_to_pivot_pct": 10.16,
+   "criteria": {
+    "tendencia": true,
+    "cerca_maximos": true,
+    "fuerza_vs_spy": true,
+    "fundamentales": true
+   },
+   "meets_criteria": true,
+   "next_earnings_date": "2027-02-04",
+   "last_earnings_date": "2026-11-04",
+   "days_to_earnings": 37,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1646,10 +1578,10 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 56.5,
+   "last_session": "2026-12-28",
+   "close": 56.35,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 56.50 por debajo de la MA50 56.63: tendencia rota",
+   "status_reason": "Cierre 56.35 por debajo de la MA50 56.74: tendencia rota",
    "pivot": 59.09,
    "entry_reference": 59.09,
    "max_entry_price": 62.04,
@@ -1660,7 +1592,7 @@
    "target_2r": 66.09,
    "partial_r": 4.0,
    "target_partial": 73.09,
-   "distance_to_pivot_pct": 4.38,
+   "distance_to_pivot_pct": 4.64,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1670,7 +1602,7 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-04",
    "last_earnings_date": "2026-10-29",
-   "days_to_earnings": 40,
+   "days_to_earnings": 37,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1681,10 +1613,10 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 51.0,
+   "last_session": "2026-12-28",
+   "close": 51.32,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 51.00 por debajo de la MA50 51.61: tendencia rota",
+   "status_reason": "Cierre 51.32 por debajo de la MA50 51.71: tendencia rota",
    "pivot": 55.4,
    "entry_reference": 55.4,
    "max_entry_price": 58.17,
@@ -1695,7 +1627,7 @@
    "target_2r": 71.6,
    "partial_r": 4.0,
    "target_partial": 87.8,
-   "distance_to_pivot_pct": 7.94,
+   "distance_to_pivot_pct": 7.36,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1705,7 +1637,7 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-24",
    "last_earnings_date": "2026-11-04",
-   "days_to_earnings": 60,
+   "days_to_earnings": 57,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1716,10 +1648,10 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 231.27,
+   "last_session": "2026-12-28",
+   "close": 231.37,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 231.27 por debajo de la MA50 245.53: tendencia rota",
+   "status_reason": "Cierre 231.37 por debajo de la MA50 245.62: tendencia rota",
    "pivot": 264.0,
    "entry_reference": 264.0,
    "max_entry_price": 277.2,
@@ -1730,7 +1662,7 @@
    "target_2r": 338.2,
    "partial_r": 4.0,
    "target_partial": 412.4,
-   "distance_to_pivot_pct": 12.4,
+   "distance_to_pivot_pct": 12.36,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1740,7 +1672,42 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-02",
    "last_earnings_date": "2026-10-27",
-   "days_to_earnings": 38,
+   "days_to_earnings": 35,
+   "blockers": [],
+   "actionable": false,
+   "warnings": [],
+   "order_enabled": false
+  },
+  {
+   "ticker": "ATRC",
+   "setup": "PULLBACK_FORMACION",
+   "entry_kind": "BASE",
+   "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
+   "last_session": "2026-12-28",
+   "close": 58.6,
+   "entry_status": "INVALIDADA",
+   "status_reason": "Cierre 58.60 por debajo de la MA50 58.71: tendencia rota",
+   "pivot": 67.23,
+   "entry_reference": 67.23,
+   "max_entry_price": 70.59,
+   "stop_reference": 58.39,
+   "risk_per_share": 8.84,
+   "risk_pct": 13.15,
+   "target_1r": 76.07,
+   "target_2r": 84.91,
+   "partial_r": 4.0,
+   "target_partial": 102.59,
+   "distance_to_pivot_pct": 12.84,
+   "criteria": {
+    "tendencia": true,
+    "cerca_maximos": true,
+    "fuerza_vs_spy": true,
+    "fundamentales": true
+   },
+   "meets_criteria": true,
+   "next_earnings_date": "2027-02-16",
+   "last_earnings_date": "2026-11-03",
+   "days_to_earnings": 49,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1751,10 +1718,10 @@
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 26.0,
+   "last_session": "2026-12-28",
+   "close": 25.61,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 26.00 por debajo de la MA50 28.59: tendencia rota",
+   "status_reason": "Cierre 25.61 por debajo de la MA50 28.43: tendencia rota",
    "pivot": 32.4,
    "entry_reference": 32.4,
    "max_entry_price": 34.02,
@@ -1765,7 +1732,7 @@
    "target_2r": 52.55,
    "partial_r": 4.0,
    "target_partial": 72.7,
-   "distance_to_pivot_pct": 19.75,
+   "distance_to_pivot_pct": 20.96,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1775,7 +1742,7 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-10",
    "last_earnings_date": "2026-11-05",
-   "days_to_earnings": 46,
+   "days_to_earnings": 43,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1786,10 +1753,10 @@
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 67.35,
+   "last_session": "2026-12-28",
+   "close": 68.47,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 67.35 por debajo de la MA50 80.46: tendencia rota",
+   "status_reason": "Cierre 68.47 por debajo de la MA50 80.08: tendencia rota",
    "pivot": 89.84,
    "entry_reference": 89.84,
    "max_entry_price": 94.33,
@@ -1800,7 +1767,7 @@
    "target_2r": 135.34,
    "partial_r": 4.0,
    "target_partial": 180.84,
-   "distance_to_pivot_pct": 25.03,
+   "distance_to_pivot_pct": 23.79,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1810,7 +1777,7 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-02-24",
    "last_earnings_date": "2026-11-24",
-   "days_to_earnings": 60,
+   "days_to_earnings": 57,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1821,21 +1788,21 @@
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 77.17,
+   "last_session": "2026-12-28",
+   "close": 76.41,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 77.17 por debajo de la MA50 91.75: tendencia rota",
-   "pivot": 107.57,
-   "entry_reference": 107.57,
-   "max_entry_price": 112.94,
+   "status_reason": "Cierre 76.41 por debajo de la MA50 91.46: tendencia rota",
+   "pivot": 106.87,
+   "entry_reference": 106.87,
+   "max_entry_price": 112.21,
    "stop_reference": 73.49,
-   "risk_per_share": 34.08,
-   "risk_pct": 31.68,
-   "target_1r": 141.64,
-   "target_2r": 175.72,
+   "risk_per_share": 33.38,
+   "risk_pct": 31.23,
+   "target_1r": 140.25,
+   "target_2r": 173.63,
    "partial_r": 4.0,
-   "target_partial": 243.87,
-   "distance_to_pivot_pct": 28.26,
+   "target_partial": 240.39,
+   "distance_to_pivot_pct": 28.5,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": true,
@@ -1845,7 +1812,7 @@
    "meets_criteria": true,
    "next_earnings_date": "2027-03-04",
    "last_earnings_date": "2026-12-03",
-   "days_to_earnings": 68,
+   "days_to_earnings": 65,
    "blockers": [],
    "actionable": false,
    "warnings": [],
@@ -1856,10 +1823,10 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 183.26,
+   "last_session": "2026-12-28",
+   "close": 181.19,
    "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 185.00 (0.9% más arriba) con volumen >= 1.4x",
+   "status_reason": "Falta un cierre sobre 185.00 (2.1% más arriba) con volumen >= 1.4x",
    "pivot": 185.0,
    "entry_reference": 185.0,
    "max_entry_price": 194.25,
@@ -1870,7 +1837,7 @@
    "target_2r": 224.78,
    "partial_r": 4.0,
    "target_partial": 264.56,
-   "distance_to_pivot_pct": 0.94,
+   "distance_to_pivot_pct": 2.06,
    "criteria": {
     "tendencia": false,
     "cerca_maximos": false,
@@ -1880,7 +1847,7 @@
    "meets_criteria": false,
    "next_earnings_date": "2027-02-23",
    "last_earnings_date": "2026-10-27",
-   "days_to_earnings": 59,
+   "days_to_earnings": 56,
    "blockers": [
     "No cumple Tendencia: precio > MA50 > MA200 y MA200 subiendo",
     "No cumple Cerca de máximos: a menos de un 15% del máximo de 52 semanas"
@@ -1894,10 +1861,10 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 45.45,
+   "last_session": "2026-12-28",
+   "close": 45.78,
    "entry_status": "ESPERANDO",
-   "status_reason": "Falta un cierre sobre 46.94 (3.2% más arriba) con volumen >= 1.4x",
+   "status_reason": "Falta un cierre sobre 46.94 (2.5% más arriba) con volumen >= 1.4x",
    "pivot": 46.94,
    "entry_reference": 46.94,
    "max_entry_price": 49.29,
@@ -1908,7 +1875,7 @@
    "target_2r": 57.46,
    "partial_r": 4.0,
    "target_partial": 67.98,
-   "distance_to_pivot_pct": 3.17,
+   "distance_to_pivot_pct": 2.47,
    "criteria": {
     "tendencia": false,
     "cerca_maximos": true,
@@ -1918,7 +1885,7 @@
    "meets_criteria": false,
    "next_earnings_date": "2027-02-23",
    "last_earnings_date": "2026-10-27",
-   "days_to_earnings": 59,
+   "days_to_earnings": 56,
    "blockers": [
     "No cumple Tendencia: precio > MA50 > MA200 y MA200 subiendo"
    ],
@@ -1931,8 +1898,8 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 82.63,
+   "last_session": "2026-12-28",
+   "close": 81.28,
    "entry_status": "RIESGO_ALTO",
    "status_reason": "Stop 75.50 a un 19.3% de la entrada 93.53 (máximo 12%)",
    "pivot": 93.53,
@@ -1945,7 +1912,7 @@
    "target_2r": 129.58,
    "partial_r": 4.0,
    "target_partial": 165.63,
-   "distance_to_pivot_pct": 11.65,
+   "distance_to_pivot_pct": 13.09,
    "criteria": {
     "tendencia": true,
     "cerca_maximos": false,
@@ -1955,7 +1922,7 @@
    "meets_criteria": false,
    "next_earnings_date": "2027-02-24",
    "last_earnings_date": "2026-10-29",
-   "days_to_earnings": 60,
+   "days_to_earnings": 57,
    "blockers": [
     "No cumple Cerca de máximos: a menos de un 15% del máximo de 52 semanas"
    ],
@@ -1968,21 +1935,21 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 27.49,
+   "last_session": "2026-12-28",
+   "close": 26.85,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 27.49 por debajo de la MA50 28.98: tendencia rota",
-   "pivot": 28.71,
-   "entry_reference": 28.71,
-   "max_entry_price": 30.15,
+   "status_reason": "Cierre 26.85 por debajo de la MA50 28.81: tendencia rota",
+   "pivot": 28.49,
+   "entry_reference": 28.49,
+   "max_entry_price": 29.91,
    "stop_reference": 24.32,
-   "risk_per_share": 4.39,
-   "risk_pct": 15.31,
-   "target_1r": 33.1,
-   "target_2r": 37.5,
+   "risk_per_share": 4.17,
+   "risk_pct": 14.65,
+   "target_1r": 32.66,
+   "target_2r": 36.84,
    "partial_r": 4.0,
-   "target_partial": 46.29,
-   "distance_to_pivot_pct": 4.25,
+   "target_partial": 45.19,
+   "distance_to_pivot_pct": 5.76,
    "criteria": {
     "tendencia": false,
     "cerca_maximos": true,
@@ -1992,7 +1959,7 @@
    "meets_criteria": false,
    "next_earnings_date": "2027-02-25",
    "last_earnings_date": "2026-11-05",
-   "days_to_earnings": 61,
+   "days_to_earnings": 58,
    "blockers": [
     "No cumple Tendencia: precio > MA50 > MA200 y MA200 subiendo"
    ],
@@ -2005,10 +1972,10 @@
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 41.35,
+   "last_session": "2026-12-28",
+   "close": 42.07,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 41.35 por debajo de la MA50 44.22: tendencia rota",
+   "status_reason": "Cierre 42.07 por debajo de la MA50 44.19: tendencia rota",
    "pivot": 49.47,
    "entry_reference": 49.47,
    "max_entry_price": 51.94,
@@ -2019,7 +1986,7 @@
    "target_2r": 69.43,
    "partial_r": 4.0,
    "target_partial": 89.39,
-   "distance_to_pivot_pct": 16.41,
+   "distance_to_pivot_pct": 14.96,
    "criteria": {
     "tendencia": false,
     "cerca_maximos": true,
@@ -2029,7 +1996,7 @@
    "meets_criteria": false,
    "next_earnings_date": "2027-02-02",
    "last_earnings_date": "2026-10-27",
-   "days_to_earnings": 38,
+   "days_to_earnings": 35,
    "blockers": [
     "No cumple Tendencia: precio > MA50 > MA200 y MA200 subiendo"
    ],
@@ -2042,10 +2009,10 @@
    "setup": "PULLBACK_FORMACION",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 61.23,
+   "last_session": "2026-12-28",
+   "close": 61.2,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 61.23 por debajo de la MA50 66.58: tendencia rota",
+   "status_reason": "Cierre 61.20 por debajo de la MA50 66.57: tendencia rota",
    "pivot": 75.23,
    "entry_reference": 75.23,
    "max_entry_price": 78.99,
@@ -2056,7 +2023,7 @@
    "target_2r": 113.69,
    "partial_r": 4.0,
    "target_partial": 152.15,
-   "distance_to_pivot_pct": 18.61,
+   "distance_to_pivot_pct": 18.65,
    "criteria": {
     "tendencia": false,
     "cerca_maximos": true,
@@ -2066,7 +2033,7 @@
    "meets_criteria": false,
    "next_earnings_date": "2027-02-10",
    "last_earnings_date": "2026-10-28",
-   "days_to_earnings": 46,
+   "days_to_earnings": 43,
    "blockers": [
     "No cumple Tendencia: precio > MA50 > MA200 y MA200 subiendo"
    ],
@@ -2079,10 +2046,10 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 9.12,
+   "last_session": "2026-12-28",
+   "close": 9.06,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 9.12 por debajo de la MA50 10.98: tendencia rota",
+   "status_reason": "Cierre 9.06 por debajo de la MA50 10.93: tendencia rota",
    "pivot": 11.86,
    "entry_reference": 11.86,
    "max_entry_price": 12.45,
@@ -2093,7 +2060,7 @@
    "target_2r": 17.98,
    "partial_r": 4.0,
    "target_partial": 24.1,
-   "distance_to_pivot_pct": 23.1,
+   "distance_to_pivot_pct": 23.61,
    "criteria": {
     "tendencia": false,
     "cerca_maximos": false,
@@ -2103,7 +2070,7 @@
    "meets_criteria": false,
    "next_earnings_date": "2027-02-25",
    "last_earnings_date": "2026-11-03",
-   "days_to_earnings": 61,
+   "days_to_earnings": 58,
    "blockers": [
     "No cumple Tendencia: precio > MA50 > MA200 y MA200 subiendo",
     "No cumple Cerca de máximos: a menos de un 15% del máximo de 52 semanas"
@@ -2117,10 +2084,10 @@
    "setup": "TENDENCIA",
    "entry_kind": "BASE",
    "trigger_rule": "Cierre > pivote con volumen >= 1.4x media 50",
-   "last_session": "2026-12-24",
-   "close": 16.93,
+   "last_session": "2026-12-28",
+   "close": 16.94,
    "entry_status": "INVALIDADA",
-   "status_reason": "Cierre 16.93 por debajo de la MA50 23.19: tendencia rota",
+   "status_reason": "Cierre 16.94 por debajo de la MA50 22.89: tendencia rota",
    "pivot": 24.37,
    "entry_reference": 24.37,
    "max_entry_price": 25.59,
@@ -2131,7 +2098,7 @@
    "target_2r": 41.71,
    "partial_r": 4.0,
    "target_partial": 59.05,
-   "distance_to_pivot_pct": 30.53,
+   "distance_to_pivot_pct": 30.49,
    "criteria": {
     "tendencia": false,
     "cerca_maximos": false,
@@ -2141,7 +2108,7 @@
    "meets_criteria": false,
    "next_earnings_date": "2027-02-25",
    "last_earnings_date": "2026-11-04",
-   "days_to_earnings": 61,
+   "days_to_earnings": 58,
    "blockers": [
     "No cumple Tendencia: precio > MA50 > MA200 y MA200 subiendo",
     "No cumple Cerca de máximos: a menos de un 15% del máximo de 52 semanas"
@@ -2153,24 +2120,18 @@
  ],
  "quotes": {
   "ALAB": {
-   "last_session": "2026-12-24",
-   "open": 208.51,
-   "high": 211.88,
-   "low": 204.67,
-   "close": 207.05,
-   "ema10": 210.72,
-   "ema20": 210.01,
-   "ma50": 225.38,
-   "ma50w": 245.2,
-   "week_close": 240.62,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 200.79,
+   "high": 210.37,
+   "low": 198.4,
+   "close": 208.85,
+   "ema10": 210.38,
+   "ema20": 209.9,
+   "ma50": 223.51,
+   "ma50w": 246.09,
+   "week_close": 207.05,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     308.38,
-     278.17,
-     289.02
-    ],
     [
      "2026-08-20",
      293.0,
@@ -2704,28 +2665,28 @@
      211.88,
      204.67,
      207.05
+    ],
+    [
+     "2026-12-28",
+     210.37,
+     198.4,
+     208.85
     ]
    ]
   },
   "AMPL": {
-   "last_session": "2026-12-24",
-   "open": 19.05,
-   "high": 19.29,
-   "low": 18.95,
-   "close": 19.17,
-   "ema10": 19.04,
-   "ema20": 18.74,
-   "ma50": 17.67,
-   "ma50w": 10.79,
-   "week_close": 19.2,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 19.01,
+   "high": 19.26,
+   "low": 18.67,
+   "close": 18.91,
+   "ema10": 19.01,
+   "ema20": 18.76,
+   "ma50": 17.73,
+   "ma50w": 10.96,
+   "week_close": 19.17,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     12.9,
-     12.41,
-     12.83
-    ],
     [
      "2026-08-20",
      13.02,
@@ -3259,28 +3220,28 @@
      19.29,
      18.95,
      19.17
+    ],
+    [
+     "2026-12-28",
+     19.26,
+     18.67,
+     18.91
     ]
    ]
   },
   "APPN": {
-   "last_session": "2026-12-24",
-   "open": 57.95,
-   "high": 58.55,
-   "low": 56.39,
-   "close": 56.74,
-   "ema10": 55.97,
-   "ema20": 55.34,
-   "ma50": 52.84,
-   "ma50w": 32.66,
-   "week_close": 54.81,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 56.79,
+   "high": 57.46,
+   "low": 55.75,
+   "close": 57.1,
+   "ema10": 56.17,
+   "ema20": 55.51,
+   "ma50": 53.11,
+   "ma50w": 33.12,
+   "week_close": 56.74,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     38.17,
-     36.21,
-     37.53
-    ],
     [
      "2026-08-20",
      37.83,
@@ -3814,28 +3775,28 @@
      58.55,
      56.39,
      56.74
+    ],
+    [
+     "2026-12-28",
+     57.46,
+     55.75,
+     57.1
     ]
    ]
   },
   "ATRC": {
-   "last_session": "2026-12-24",
-   "open": 59.79,
-   "high": 61.35,
-   "low": 59.79,
-   "close": 60.19,
-   "ema10": 60.73,
-   "ema20": 59.94,
-   "ma50": 58.7,
-   "ma50w": 41.19,
-   "week_close": 63.09,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 60.29,
+   "high": 61.76,
+   "low": 58.39,
+   "close": 58.6,
+   "ema10": 60.34,
+   "ema20": 59.81,
+   "ma50": 58.71,
+   "ma50w": 41.57,
+   "week_close": 60.19,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     47.98,
-     46.28,
-     47.61
-    ],
     [
      "2026-08-20",
      48.46,
@@ -4369,28 +4330,28 @@
      61.35,
      59.79,
      60.19
+    ],
+    [
+     "2026-12-28",
+     61.76,
+     58.39,
+     58.6
     ]
    ]
   },
   "AVAH": {
-   "last_session": "2026-12-24",
-   "open": 13.08,
-   "high": 13.22,
-   "low": 12.98,
-   "close": 13.04,
-   "ema10": 12.96,
-   "ema20": 12.73,
-   "ma50": 12.58,
-   "ma50w": 9.67,
-   "week_close": 13.2,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 13.01,
+   "high": 13.48,
+   "low": 13.01,
+   "close": 13.3,
+   "ema10": 13.02,
+   "ema20": 12.78,
+   "ma50": 12.6,
+   "ma50w": 9.76,
+   "week_close": 13.04,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     13.16,
-     12.69,
-     13.16
-    ],
     [
      "2026-08-20",
      13.4,
@@ -4924,28 +4885,28 @@
      13.22,
      12.98,
      13.04
+    ],
+    [
+     "2026-12-28",
+     13.48,
+     13.01,
+     13.3
     ]
    ]
   },
   "AVPT": {
-   "last_session": "2026-12-24",
-   "open": 19.07,
-   "high": 19.3,
-   "low": 18.91,
-   "close": 19.0,
-   "ema10": 18.72,
-   "ema20": 18.29,
-   "ma50": 17.18,
-   "ma50w": 12.73,
-   "week_close": 19.29,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 19.05,
+   "high": 19.29,
+   "low": 18.88,
+   "close": 18.97,
+   "ema10": 18.76,
+   "ema20": 18.36,
+   "ma50": 17.27,
+   "ma50w": 12.84,
+   "week_close": 19.0,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     13.5,
-     13.22,
-     13.28
-    ],
     [
      "2026-08-20",
      13.26,
@@ -5479,28 +5440,28 @@
      19.3,
      18.91,
      19.0
+    ],
+    [
+     "2026-12-28",
+     19.29,
+     18.88,
+     18.97
     ]
    ]
   },
   "BE": {
-   "last_session": "2026-12-24",
-   "open": 217.54,
-   "high": 220.74,
-   "low": 211.35,
-   "close": 212.42,
-   "ema10": 204.81,
-   "ema20": 199.73,
-   "ma50": 197.61,
-   "ma50w": 210.56,
-   "week_close": 212.87,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 207.78,
+   "high": 214.46,
+   "low": 206.01,
+   "close": 214.14,
+   "ema10": 206.5,
+   "ema20": 201.1,
+   "ma50": 197.16,
+   "ma50w": 212.13,
+   "week_close": 212.42,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     212.56,
-     200.09,
-     206.63
-    ],
     [
      "2026-08-20",
      206.85,
@@ -6034,28 +5995,28 @@
      220.74,
      211.35,
      212.42
+    ],
+    [
+     "2026-12-28",
+     214.46,
+     206.01,
+     214.14
     ]
    ]
   },
   "BIIB": {
-   "last_session": "2026-12-24",
-   "open": 301.63,
-   "high": 305.19,
-   "low": 300.09,
-   "close": 304.43,
-   "ema10": 298.25,
-   "ema20": 290.68,
-   "ma50": 266.61,
-   "ma50w": 211.22,
-   "week_close": 298.74,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 304.13,
+   "high": 305.99,
+   "low": 302.46,
+   "close": 303.62,
+   "ema10": 299.22,
+   "ema20": 291.91,
+   "ma50": 267.97,
+   "ma50w": 213.55,
+   "week_close": 304.43,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     222.15,
-     215.08,
-     221.56
-    ],
     [
      "2026-08-20",
      221.29,
@@ -6589,28 +6550,28 @@
      305.19,
      300.09,
      304.43
+    ],
+    [
+     "2026-12-28",
+     305.99,
+     302.46,
+     303.62
     ]
    ]
   },
   "BTSG": {
-   "last_session": "2026-12-24",
-   "open": 70.0,
-   "high": 70.4,
-   "low": 69.09,
-   "close": 69.23,
-   "ema10": 68.46,
-   "ema20": 67.96,
-   "ma50": 66.35,
-   "ma50w": 56.15,
-   "week_close": 69.54,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 69.23,
+   "high": 69.57,
+   "low": 68.82,
+   "close": 69.1,
+   "ema10": 68.58,
+   "ema20": 68.07,
+   "ma50": 66.48,
+   "ma50w": 56.78,
+   "week_close": 69.23,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     60.41,
-     58.42,
-     59.33
-    ],
     [
      "2026-08-20",
      60.12,
@@ -7144,28 +7105,28 @@
      70.4,
      69.09,
      69.23
+    ],
+    [
+     "2026-12-28",
+     69.57,
+     68.82,
+     69.1
     ]
    ]
   },
   "CAI": {
-   "last_session": "2026-12-24",
-   "open": 17.2,
-   "high": 17.61,
-   "low": 16.87,
-   "close": 16.93,
+   "last_session": "2026-12-28",
+   "open": 16.74,
+   "high": 17.02,
+   "low": 16.54,
+   "close": 16.94,
    "ema10": 16.94,
-   "ema20": 17.79,
-   "ma50": 23.19,
-   "ma50w": 21.38,
-   "week_close": 16.33,
-   "week_end": "2026-12-18",
+   "ema20": 17.71,
+   "ma50": 22.89,
+   "ma50w": 21.15,
+   "week_close": 16.93,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     22.94,
-     21.92,
-     22.76
-    ],
     [
      "2026-08-20",
      24.76,
@@ -7699,28 +7660,28 @@
      17.61,
      16.87,
      16.93
+    ],
+    [
+     "2026-12-28",
+     17.02,
+     16.54,
+     16.94
     ]
    ]
   },
   "CART": {
-   "last_session": "2026-12-24",
-   "open": 56.12,
-   "high": 56.75,
-   "low": 56.12,
-   "close": 56.5,
-   "ema10": 56.42,
-   "ema20": 56.55,
-   "ma50": 56.63,
-   "ma50w": 45.22,
-   "week_close": 56.33,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 56.5,
+   "high": 56.6,
+   "low": 56.24,
+   "close": 56.35,
+   "ema10": 56.4,
+   "ema20": 56.53,
+   "ma50": 56.74,
+   "ma50w": 45.53,
+   "week_close": 56.5,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     50.97,
-     48.6,
-     50.67
-    ],
     [
      "2026-08-20",
      51.81,
@@ -8254,28 +8215,28 @@
      56.75,
      56.12,
      56.5
+    ],
+    [
+     "2026-12-28",
+     56.6,
+     56.24,
+     56.35
     ]
    ]
   },
   "CDNA": {
-   "last_session": "2026-12-24",
-   "open": 82.16,
-   "high": 83.82,
-   "low": 81.81,
-   "close": 82.63,
-   "ema10": 85.07,
-   "ema20": 83.59,
-   "ma50": 78.78,
-   "ma50w": 40.07,
-   "week_close": 88.1,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 81.51,
+   "high": 82.31,
+   "low": 80.12,
+   "close": 81.28,
+   "ema10": 84.38,
+   "ema20": 83.37,
+   "ma50": 79.07,
+   "ma50w": 41.38,
+   "week_close": 82.63,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     48.43,
-     46.41,
-     46.51
-    ],
     [
      "2026-08-20",
      47.85,
@@ -8809,28 +8770,28 @@
      83.82,
      81.81,
      82.63
+    ],
+    [
+     "2026-12-28",
+     82.31,
+     80.12,
+     81.28
     ]
    ]
   },
   "EW": {
-   "last_session": "2026-12-24",
-   "open": 106.03,
-   "high": 106.23,
-   "low": 105.54,
-   "close": 106.12,
-   "ema10": 105.9,
+   "last_session": "2026-12-28",
+   "open": 106.21,
+   "high": 106.39,
+   "low": 105.3,
+   "close": 105.39,
+   "ema10": 105.8,
    "ema20": 105.37,
-   "ma50": 101.08,
-   "ma50w": 87.94,
-   "week_close": 105.9,
-   "week_end": "2026-12-18",
+   "ma50": 101.42,
+   "ma50w": 88.36,
+   "week_close": 106.12,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     93.25,
-     91.27,
-     92.28
-    ],
     [
      "2026-08-20",
      92.27,
@@ -9364,28 +9325,28 @@
      106.23,
      105.54,
      106.12
+    ],
+    [
+     "2026-12-28",
+     106.39,
+     105.3,
+     105.39
     ]
    ]
   },
   "EXLS": {
-   "last_session": "2026-12-24",
-   "open": 45.01,
-   "high": 45.48,
-   "low": 45.01,
-   "close": 45.45,
-   "ema10": 44.52,
-   "ema20": 44.25,
-   "ma50": 43.2,
-   "ma50w": 34.62,
-   "week_close": 44.59,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 45.99,
+   "high": 45.99,
+   "low": 45.35,
+   "close": 45.78,
+   "ema10": 44.75,
+   "ema20": 44.4,
+   "ma50": 43.33,
+   "ma50w": 34.67,
+   "week_close": 45.45,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     37.41,
-     35.6,
-     37.02
-    ],
     [
      "2026-08-20",
      37.89,
@@ -9919,28 +9880,28 @@
      45.48,
      45.01,
      45.45
+    ],
+    [
+     "2026-12-28",
+     45.99,
+     45.35,
+     45.78
     ]
    ]
   },
   "FIVN": {
-   "last_session": "2026-12-24",
-   "open": 27.97,
-   "high": 27.97,
-   "low": 27.17,
-   "close": 27.49,
-   "ema10": 26.5,
-   "ema20": 26.36,
-   "ma50": 28.98,
-   "ma50w": 24.28,
-   "week_close": 26.45,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 27.21,
+   "high": 27.41,
+   "low": 26.65,
+   "close": 26.85,
+   "ema10": 26.56,
+   "ema20": 26.41,
+   "ma50": 28.81,
+   "ma50w": 24.43,
+   "week_close": 27.49,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     33.5,
-     32.18,
-     32.74
-    ],
     [
      "2026-08-20",
      33.09,
@@ -10474,28 +10435,28 @@
      27.97,
      27.17,
      27.49
+    ],
+    [
+     "2026-12-28",
+     27.41,
+     26.65,
+     26.85
     ]
    ]
   },
   "IAU": {
-   "last_session": "2026-12-24",
-   "open": 68.29,
-   "high": 68.52,
-   "low": 68.11,
-   "close": 68.17,
-   "ema10": 68.6,
-   "ema20": 69.31,
-   "ma50": 72.11,
-   "ma50w": 82.55,
-   "week_close": 68.5,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 67.47,
+   "high": 67.57,
+   "low": 67.28,
+   "close": 67.48,
+   "ema10": 68.4,
+   "ema20": 69.13,
+   "ma50": 71.89,
+   "ma50w": 82.21,
+   "week_close": 68.17,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     84.85,
-     83.52,
-     84.84
-    ],
     [
      "2026-08-20",
      85.36,
@@ -11029,28 +10990,28 @@
      68.52,
      68.11,
      68.17
+    ],
+    [
+     "2026-12-28",
+     67.57,
+     67.28,
+     67.48
     ]
    ]
   },
   "INTA": {
-   "last_session": "2026-12-24",
-   "open": 40.84,
-   "high": 41.48,
-   "low": 40.82,
-   "close": 41.35,
-   "ema10": 41.8,
-   "ema20": 42.8,
-   "ma50": 44.22,
-   "ma50w": 32.54,
-   "week_close": 41.47,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 40.98,
+   "high": 42.31,
+   "low": 40.69,
+   "close": 42.07,
+   "ema10": 41.85,
+   "ema20": 42.73,
+   "ma50": 44.19,
+   "ma50w": 32.5,
+   "week_close": 41.35,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     40.76,
-     39.15,
-     40.09
-    ],
     [
      "2026-08-20",
      40.39,
@@ -11584,28 +11545,28 @@
      41.48,
      40.82,
      41.35
+    ],
+    [
+     "2026-12-28",
+     42.31,
+     40.69,
+     42.07
     ]
    ]
   },
   "KNSA": {
-   "last_session": "2026-12-24",
-   "open": 104.98,
-   "high": 106.97,
-   "low": 104.26,
-   "close": 105.38,
-   "ema10": 104.65,
-   "ema20": 103.43,
-   "ma50": 96.45,
-   "ma50w": 65.13,
-   "week_close": 105.45,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 105.89,
+   "high": 106.4,
+   "low": 103.75,
+   "close": 103.92,
+   "ema10": 104.51,
+   "ema20": 103.48,
+   "ma50": 96.93,
+   "ma50w": 66.38,
+   "week_close": 105.38,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     81.57,
-     79.27,
-     80.8
-    ],
     [
      "2026-08-20",
      80.12,
@@ -12139,583 +12100,28 @@
      106.97,
      104.26,
      105.38
-    ]
-   ]
-  },
-  "LFST": {
-   "last_session": "2026-12-24",
-   "open": 15.1,
-   "high": 15.24,
-   "low": 14.78,
-   "close": 14.85,
-   "ema10": 14.81,
-   "ema20": 14.59,
-   "ma50": 13.9,
-   "ma50w": 9.98,
-   "week_close": 15.15,
-   "week_end": "2026-12-18",
-   "bars": [
-    [
-     "2026-08-19",
-     12.85,
-     12.43,
-     12.83
-    ],
-    [
-     "2026-08-20",
-     12.97,
-     12.6,
-     12.65
-    ],
-    [
-     "2026-08-21",
-     12.72,
-     12.41,
-     12.47
-    ],
-    [
-     "2026-08-24",
-     12.65,
-     12.11,
-     12.16
-    ],
-    [
-     "2026-08-25",
-     12.3,
-     11.91,
-     12.28
-    ],
-    [
-     "2026-08-26",
-     12.48,
-     12.01,
-     12.15
-    ],
-    [
-     "2026-08-27",
-     12.48,
-     12.1,
-     12.3
-    ],
-    [
-     "2026-08-28",
-     12.59,
-     12.23,
-     12.31
-    ],
-    [
-     "2026-08-31",
-     12.4,
-     12.04,
-     12.36
-    ],
-    [
-     "2026-09-01",
-     12.76,
-     12.27,
-     12.6
-    ],
-    [
-     "2026-09-02",
-     13.15,
-     12.74,
-     12.89
-    ],
-    [
-     "2026-09-03",
-     13.09,
-     12.76,
-     12.83
-    ],
-    [
-     "2026-09-04",
-     12.98,
-     12.54,
-     12.73
-    ],
-    [
-     "2026-09-08",
-     12.9,
-     12.48,
-     12.8
-    ],
-    [
-     "2026-09-09",
-     12.82,
-     12.38,
-     12.62
-    ],
-    [
-     "2026-09-10",
-     13.27,
-     12.6,
-     13.0
-    ],
-    [
-     "2026-09-11",
-     13.28,
-     12.94,
-     12.97
-    ],
-    [
-     "2026-09-14",
-     13.56,
-     13.05,
-     13.38
-    ],
-    [
-     "2026-09-15",
-     13.34,
-     12.7,
-     13.06
-    ],
-    [
-     "2026-09-16",
-     13.36,
-     12.76,
-     12.79
-    ],
-    [
-     "2026-09-17",
-     13.11,
-     12.59,
-     12.61
-    ],
-    [
-     "2026-09-18",
-     12.62,
-     12.33,
-     12.57
-    ],
-    [
-     "2026-09-21",
-     12.72,
-     12.4,
-     12.67
-    ],
-    [
-     "2026-09-22",
-     12.91,
-     12.52,
-     12.55
-    ],
-    [
-     "2026-09-23",
-     12.51,
-     11.75,
-     12.08
-    ],
-    [
-     "2026-09-24",
-     12.17,
-     11.78,
-     11.8
-    ],
-    [
-     "2026-09-25",
-     12.05,
-     11.76,
-     11.84
-    ],
-    [
-     "2026-09-28",
-     11.99,
-     11.7,
-     11.84
-    ],
-    [
-     "2026-09-29",
-     11.9,
-     11.6,
-     11.89
-    ],
-    [
-     "2026-09-30",
-     12.17,
-     11.85,
-     12.03
-    ],
-    [
-     "2026-10-01",
-     12.25,
-     11.84,
-     11.91
-    ],
-    [
-     "2026-10-02",
-     12.08,
-     11.47,
-     11.83
-    ],
-    [
-     "2026-10-05",
-     12.24,
-     11.83,
-     12.22
-    ],
-    [
-     "2026-10-06",
-     12.32,
-     11.92,
-     12.12
-    ],
-    [
-     "2026-10-07",
-     12.3,
-     11.96,
-     12.11
-    ],
-    [
-     "2026-10-08",
-     12.16,
-     11.85,
-     12.06
-    ],
-    [
-     "2026-10-09",
-     12.46,
-     12.03,
-     12.42
-    ],
-    [
-     "2026-10-12",
-     12.54,
-     12.38,
-     12.48
-    ],
-    [
-     "2026-10-13",
-     12.68,
-     12.29,
-     12.32
-    ],
-    [
-     "2026-10-14",
-     12.53,
-     12.16,
-     12.52
-    ],
-    [
-     "2026-10-15",
-     12.62,
-     12.32,
-     12.37
-    ],
-    [
-     "2026-10-16",
-     12.49,
-     11.68,
-     11.74
-    ],
-    [
-     "2026-10-19",
-     11.92,
-     11.69,
-     11.77
-    ],
-    [
-     "2026-10-20",
-     12.32,
-     11.81,
-     12.22
-    ],
-    [
-     "2026-10-21",
-     12.4,
-     12.01,
-     12.33
-    ],
-    [
-     "2026-10-22",
-     12.63,
-     12.17,
-     12.56
-    ],
-    [
-     "2026-10-23",
-     12.95,
-     12.41,
-     12.93
-    ],
-    [
-     "2026-10-26",
-     13.19,
-     12.82,
-     13.06
-    ],
-    [
-     "2026-10-27",
-     13.25,
-     12.94,
-     13.1
-    ],
-    [
-     "2026-10-28",
-     13.62,
-     13.05,
-     13.39
-    ],
-    [
-     "2026-10-29",
-     13.65,
-     13.32,
-     13.64
-    ],
-    [
-     "2026-10-30",
-     13.76,
-     13.27,
-     13.4
-    ],
-    [
-     "2026-11-02",
-     13.6,
-     13.18,
-     13.26
-    ],
-    [
-     "2026-11-03",
-     13.69,
-     13.28,
-     13.37
-    ],
-    [
-     "2026-11-04",
-     14.31,
-     13.35,
-     14.21
-    ],
-    [
-     "2026-11-05",
-     15.66,
-     13.39,
-     13.43
-    ],
-    [
-     "2026-11-06",
-     14.06,
-     13.27,
-     13.77
-    ],
-    [
-     "2026-11-09",
-     14.91,
-     13.2,
-     14.6
-    ],
-    [
-     "2026-11-10",
-     14.88,
-     14.28,
-     14.56
-    ],
-    [
-     "2026-11-11",
-     14.91,
-     14.24,
-     14.37
-    ],
-    [
-     "2026-11-12",
-     14.54,
-     14.03,
-     14.15
-    ],
-    [
-     "2026-11-13",
-     14.3,
-     13.68,
-     14.08
-    ],
-    [
-     "2026-11-16",
-     14.56,
-     14.09,
-     14.48
-    ],
-    [
-     "2026-11-17",
-     14.48,
-     14.15,
-     14.17
-    ],
-    [
-     "2026-11-18",
-     14.27,
-     13.6,
-     13.77
-    ],
-    [
-     "2026-11-19",
-     14.12,
-     13.14,
-     13.34
-    ],
-    [
-     "2026-11-20",
-     13.83,
-     13.21,
-     13.82
-    ],
-    [
-     "2026-11-23",
-     14.78,
-     13.94,
-     14.44
-    ],
-    [
-     "2026-11-24",
-     14.73,
-     14.12,
-     14.16
-    ],
-    [
-     "2026-11-25",
-     14.52,
-     13.55,
-     14.48
-    ],
-    [
-     "2026-11-27",
-     14.73,
-     14.41,
-     14.61
-    ],
-    [
-     "2026-11-30",
-     14.15,
-     13.65,
-     13.99
-    ],
-    [
-     "2026-12-01",
-     14.14,
-     13.75,
-     13.87
-    ],
-    [
-     "2026-12-02",
-     14.19,
-     11.69,
-     12.88
-    ],
-    [
-     "2026-12-03",
-     13.86,
-     12.54,
-     13.78
-    ],
-    [
-     "2026-12-04",
-     14.5,
-     13.61,
-     14.43
-    ],
-    [
-     "2026-12-07",
-     14.74,
-     14.06,
-     14.63
-    ],
-    [
-     "2026-12-08",
-     14.85,
-     14.51,
-     14.71
-    ],
-    [
-     "2026-12-09",
-     14.86,
-     14.47,
-     14.58
-    ],
-    [
-     "2026-12-10",
-     14.63,
-     14.31,
-     14.38
-    ],
-    [
-     "2026-12-11",
-     14.52,
-     14.16,
-     14.44
-    ],
-    [
-     "2026-12-14",
-     14.74,
-     14.38,
-     14.67
-    ],
-    [
-     "2026-12-15",
-     14.94,
-     14.47,
-     14.7
-    ],
-    [
-     "2026-12-16",
-     15.1,
-     14.53,
-     14.82
-    ],
-    [
-     "2026-12-17",
-     14.86,
-     14.56,
-     14.69
-    ],
-    [
-     "2026-12-18",
-     15.24,
-     14.61,
-     15.15
-    ],
-    [
-     "2026-12-21",
-     15.3,
-     15.02,
-     15.16
-    ],
-    [
-     "2026-12-22",
-     15.36,
-     14.72,
-     14.84
-    ],
-    [
-     "2026-12-23",
-     15.02,
-     14.68,
-     14.96
     ],
     [
-     "2026-12-24",
-     15.24,
-     14.78,
-     14.85
+     "2026-12-28",
+     106.4,
+     103.75,
+     103.92
     ]
    ]
   },
   "MANH": {
-   "last_session": "2026-12-24",
-   "open": 228.8,
-   "high": 234.41,
-   "low": 228.59,
-   "close": 231.27,
-   "ema10": 235.95,
-   "ema20": 240.79,
-   "ma50": 245.53,
-   "ma50w": 178.68,
-   "week_close": 241.75,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 230.26,
+   "high": 232.61,
+   "low": 228.82,
+   "close": 231.37,
+   "ema10": 235.11,
+   "ema20": 239.9,
+   "ma50": 245.62,
+   "ma50w": 179.8,
+   "week_close": 231.27,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     207.37,
-     198.19,
-     205.99
-    ],
     [
      "2026-08-20",
      213.4,
@@ -13249,28 +12655,28 @@
      234.41,
      228.59,
      231.27
+    ],
+    [
+     "2026-12-28",
+     232.61,
+     228.82,
+     231.37
     ]
    ]
   },
   "OPRT": {
-   "last_session": "2026-12-24",
-   "open": 10.65,
-   "high": 10.96,
-   "low": 10.59,
-   "close": 10.81,
-   "ema10": 10.64,
-   "ema20": 10.7,
-   "ma50": 10.61,
-   "ma50w": 6.9,
-   "week_close": 10.71,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 10.79,
+   "high": 11.05,
+   "low": 10.63,
+   "close": 10.97,
+   "ema10": 10.7,
+   "ema20": 10.72,
+   "ma50": 10.65,
+   "ma50w": 7.01,
+   "week_close": 10.81,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     7.81,
-     7.54,
-     7.55
-    ],
     [
      "2026-08-20",
      7.51,
@@ -13804,28 +13210,28 @@
      10.96,
      10.59,
      10.81
+    ],
+    [
+     "2026-12-28",
+     11.05,
+     10.63,
+     10.97
     ]
    ]
   },
   "OSCR": {
-   "last_session": "2026-12-24",
-   "open": 26.09,
-   "high": 26.54,
-   "low": 25.99,
-   "close": 26.0,
-   "ema10": 25.5,
-   "ema20": 25.8,
-   "ma50": 28.59,
-   "ma50w": 23.85,
-   "week_close": 25.09,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 25.87,
+   "high": 26.11,
+   "low": 25.24,
+   "close": 25.61,
+   "ema10": 25.52,
+   "ema20": 25.78,
+   "ma50": 28.43,
+   "ma50w": 24.02,
+   "week_close": 26.0,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     32.44,
-     30.5,
-     32.3
-    ],
     [
      "2026-08-20",
      33.48,
@@ -14359,28 +13765,28 @@
      26.54,
      25.99,
      26.0
+    ],
+    [
+     "2026-12-28",
+     26.11,
+     25.24,
+     25.61
     ]
    ]
   },
   "PAYS": {
-   "last_session": "2026-12-24",
-   "open": 15.99,
-   "high": 16.02,
-   "low": 15.59,
-   "close": 15.62,
-   "ema10": 14.82,
-   "ema20": 13.94,
-   "ma50": 13.11,
-   "ma50w": 8.82,
-   "week_close": 14.94,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 15.65,
+   "high": 15.85,
+   "low": 14.94,
+   "close": 15.03,
+   "ema10": 14.86,
+   "ema20": 14.04,
+   "ma50": 13.1,
+   "ma50w": 9.04,
+   "week_close": 15.62,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     13.96,
-     13.25,
-     13.8
-    ],
     [
      "2026-08-20",
      13.88,
@@ -14914,28 +14320,28 @@
      16.02,
      15.59,
      15.62
+    ],
+    [
+     "2026-12-28",
+     15.85,
+     14.94,
+     15.03
     ]
    ]
   },
   "PCTY": {
-   "last_session": "2026-12-24",
-   "open": 177.27,
-   "high": 179.49,
-   "low": 176.08,
-   "close": 179.18,
-   "ema10": 177.26,
-   "ema20": 177.63,
-   "ma50": 176.07,
-   "ma50w": 134.39,
-   "week_close": 175.16,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 179.19,
+   "high": 182.0,
+   "low": 178.68,
+   "close": 181.01,
+   "ema10": 177.94,
+   "ema20": 177.95,
+   "ma50": 176.37,
+   "ma50w": 134.97,
+   "week_close": 179.18,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     151.34,
-     147.0,
-     149.31
-    ],
     [
      "2026-08-20",
      154.1,
@@ -15469,28 +14875,28 @@
      179.49,
      176.08,
      179.18
+    ],
+    [
+     "2026-12-28",
+     182.0,
+     178.68,
+     181.01
     ]
    ]
   },
   "PLTR": {
-   "last_session": "2026-12-24",
-   "open": 207.9,
-   "high": 209.55,
-   "low": 206.94,
-   "close": 208.16,
-   "ema10": 197.78,
-   "ema20": 189.61,
-   "ma50": 180.58,
-   "ma50w": 156.26,
-   "week_close": 204.26,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 205.73,
+   "high": 207.65,
+   "low": 203.05,
+   "close": 206.82,
+   "ema10": 199.42,
+   "ema20": 191.25,
+   "ma50": 180.71,
+   "ma50w": 156.87,
+   "week_close": 208.16,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     176.82,
-     169.77,
-     175.19
-    ],
     [
      "2026-08-20",
      176.46,
@@ -16024,28 +15430,28 @@
      209.55,
      206.94,
      208.16
+    ],
+    [
+     "2026-12-28",
+     207.65,
+     203.05,
+     206.82
     ]
    ]
   },
   "PRCH": {
-   "last_session": "2026-12-24",
-   "open": 22.96,
-   "high": 23.45,
-   "low": 22.8,
-   "close": 23.33,
-   "ema10": 23.15,
-   "ema20": 22.7,
-   "ma50": 21.02,
-   "ma50w": 13.4,
-   "week_close": 23.87,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 23.11,
+   "high": 23.98,
+   "low": 23.11,
+   "close": 23.72,
+   "ema10": 23.25,
+   "ema20": 22.8,
+   "ma50": 21.14,
+   "ma50w": 13.67,
+   "week_close": 23.33,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     17.38,
-     16.66,
-     17.04
-    ],
     [
      "2026-08-20",
      17.36,
@@ -16579,28 +15985,28 @@
      23.45,
      22.8,
      23.33
+    ],
+    [
+     "2026-12-28",
+     23.98,
+     23.11,
+     23.72
     ]
    ]
   },
   "QNST": {
-   "last_session": "2026-12-24",
-   "open": 21.18,
-   "high": 21.56,
-   "low": 20.99,
-   "close": 20.99,
-   "ema10": 20.97,
-   "ema20": 20.55,
-   "ma50": 19.02,
-   "ma50w": 15.34,
-   "week_close": 21.3,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 20.99,
+   "high": 21.13,
+   "low": 20.25,
+   "close": 20.34,
+   "ema10": 20.85,
+   "ema20": 20.53,
+   "ma50": 19.1,
+   "ma50w": 15.46,
+   "week_close": 20.99,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     21.21,
-     20.73,
-     21.06
-    ],
     [
      "2026-08-20",
      21.23,
@@ -17134,28 +16540,28 @@
      21.56,
      20.99,
      20.99
+    ],
+    [
+     "2026-12-28",
+     21.13,
+     20.25,
+     20.34
     ]
    ]
   },
   "QTWO": {
-   "last_session": "2026-12-24",
-   "open": 60.99,
-   "high": 61.69,
-   "low": 60.6,
-   "close": 61.23,
-   "ema10": 60.24,
-   "ema20": 61.88,
-   "ma50": 66.58,
-   "ma50w": 56.71,
-   "week_close": 59.42,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 60.98,
+   "high": 61.92,
+   "low": 60.87,
+   "close": 61.2,
+   "ema10": 60.42,
+   "ema20": 61.81,
+   "ma50": 66.57,
+   "ma50w": 56.52,
+   "week_close": 61.23,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     65.77,
-     63.22,
-     64.08
-    ],
     [
      "2026-08-20",
      64.93,
@@ -17689,28 +17095,28 @@
      61.69,
      60.6,
      61.23
+    ],
+    [
+     "2026-12-28",
+     61.92,
+     60.87,
+     61.2
     ]
    ]
   },
   "RBRK": {
-   "last_session": "2026-12-24",
-   "open": 141.0,
-   "high": 143.28,
-   "low": 139.75,
-   "close": 142.82,
-   "ema10": 129.3,
-   "ema20": 122.21,
-   "ma50": 116.63,
-   "ma50w": 81.2,
-   "week_close": 131.25,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 141.37,
+   "high": 144.18,
+   "low": 139.47,
+   "close": 143.73,
+   "ema10": 131.92,
+   "ema20": 124.26,
+   "ma50": 117.13,
+   "ma50w": 82.65,
+   "week_close": 142.82,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     101.7,
-     96.39,
-     99.78
-    ],
     [
      "2026-08-20",
      100.63,
@@ -18244,28 +17650,28 @@
      143.28,
      139.75,
      142.82
+    ],
+    [
+     "2026-12-28",
+     144.18,
+     139.47,
+     143.73
     ]
    ]
   },
   "RGEN": {
-   "last_session": "2026-12-24",
-   "open": 183.29,
-   "high": 183.95,
-   "low": 181.38,
-   "close": 183.26,
-   "ema10": 178.42,
-   "ema20": 176.03,
-   "ma50": 174.47,
-   "ma50w": 148.36,
-   "week_close": 177.62,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 182.66,
+   "high": 183.49,
+   "low": 180.36,
+   "close": 181.19,
+   "ema10": 178.92,
+   "ema20": 176.52,
+   "ma50": 174.41,
+   "ma50w": 148.69,
+   "week_close": 183.26,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     179.87,
-     170.0,
-     176.36
-    ],
     [
      "2026-08-20",
      188.73,
@@ -18799,28 +18205,28 @@
      183.95,
      181.38,
      183.26
+    ],
+    [
+     "2026-12-28",
+     183.49,
+     180.36,
+     181.19
     ]
    ]
   },
   "SPT": {
-   "last_session": "2026-12-24",
-   "open": 8.87,
-   "high": 9.22,
-   "low": 8.87,
-   "close": 9.12,
-   "ema10": 9.46,
-   "ema20": 9.91,
-   "ma50": 10.98,
-   "ma50w": 8.65,
-   "week_close": 9.27,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 9.02,
+   "high": 9.15,
+   "low": 8.92,
+   "close": 9.06,
+   "ema10": 9.39,
+   "ema20": 9.82,
+   "ma50": 10.93,
+   "ma50w": 8.62,
+   "week_close": 9.12,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     10.28,
-     9.7,
-     10.03
-    ],
     [
      "2026-08-20",
      10.36,
@@ -19354,28 +18760,28 @@
      9.22,
      8.87,
      9.12
+    ],
+    [
+     "2026-12-28",
+     9.15,
+     8.92,
+     9.06
     ]
    ]
   },
   "SWIM": {
-   "last_session": "2026-12-24",
+   "last_session": "2026-12-28",
    "open": 8.62,
    "high": 8.73,
-   "low": 8.6,
-   "close": 8.66,
-   "ema10": 8.78,
-   "ema20": 8.69,
-   "ma50": 8.02,
-   "ma50w": 6.5,
-   "week_close": 8.77,
-   "week_end": "2026-12-18",
+   "low": 8.45,
+   "close": 8.49,
+   "ema10": 8.73,
+   "ema20": 8.67,
+   "ma50": 8.07,
+   "ma50w": 6.55,
+   "week_close": 8.66,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     7.22,
-     7.07,
-     7.19
-    ],
     [
      "2026-08-20",
      7.14,
@@ -19909,28 +19315,28 @@
      8.73,
      8.6,
      8.66
+    ],
+    [
+     "2026-12-28",
+     8.73,
+     8.45,
+     8.49
     ]
    ]
   },
   "TBBB": {
-   "last_session": "2026-12-24",
-   "open": 65.47,
-   "high": 65.47,
-   "low": 64.26,
-   "close": 64.33,
-   "ema10": 65.17,
-   "ema20": 65.39,
-   "ma50": 63.97,
-   "ma50w": 45.37,
-   "week_close": 65.89,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 64.35,
+   "high": 64.97,
+   "low": 63.96,
+   "close": 64.18,
+   "ema10": 64.99,
+   "ema20": 65.28,
+   "ma50": 64.14,
+   "ma50w": 45.98,
+   "week_close": 64.33,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     49.76,
-     48.2,
-     49.52
-    ],
     [
      "2026-08-20",
      50.0,
@@ -20464,28 +19870,28 @@
      65.47,
      64.26,
      64.33
+    ],
+    [
+     "2026-12-28",
+     64.97,
+     63.96,
+     64.18
     ]
    ]
   },
   "TGTX": {
-   "last_session": "2026-12-24",
-   "open": 66.05,
-   "high": 66.61,
-   "low": 65.54,
-   "close": 65.91,
-   "ema10": 65.62,
-   "ema20": 65.63,
-   "ma50": 62.95,
-   "ma50w": 46.54,
-   "week_close": 65.02,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 65.69,
+   "high": 65.71,
+   "low": 64.2,
+   "close": 64.76,
+   "ema10": 65.47,
+   "ema20": 65.55,
+   "ma50": 63.13,
+   "ma50w": 47.29,
+   "week_close": 65.91,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     52.33,
-     50.71,
-     51.69
-    ],
     [
      "2026-08-20",
      53.18,
@@ -21019,28 +20425,28 @@
      66.61,
      65.54,
      65.91
+    ],
+    [
+     "2026-12-28",
+     65.71,
+     64.2,
+     64.76
     ]
    ]
   },
   "TREX": {
-   "last_session": "2026-12-24",
-   "open": 51.05,
-   "high": 51.39,
-   "low": 50.58,
-   "close": 51.0,
-   "ema10": 50.63,
-   "ema20": 51.15,
-   "ma50": 51.61,
-   "ma50w": 44.51,
-   "week_close": 48.94,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 50.91,
+   "high": 51.38,
+   "low": 50.69,
+   "close": 51.32,
+   "ema10": 50.76,
+   "ema20": 51.17,
+   "ma50": 51.71,
+   "ma50w": 44.69,
+   "week_close": 51.0,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     49.65,
-     48.0,
-     48.29
-    ],
     [
      "2026-08-20",
      47.69,
@@ -21574,28 +20980,28 @@
      51.39,
      50.58,
      51.0
+    ],
+    [
+     "2026-12-28",
+     51.38,
+     50.69,
+     51.32
     ]
    ]
   },
   "URBN": {
-   "last_session": "2026-12-24",
-   "open": 68.92,
-   "high": 69.41,
-   "low": 67.09,
-   "close": 67.35,
-   "ema10": 69.45,
-   "ema20": 71.94,
-   "ma50": 80.46,
-   "ma50w": 74.05,
-   "week_close": 69.75,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 68.17,
+   "high": 69.62,
+   "low": 68.11,
+   "close": 68.47,
+   "ema10": 69.27,
+   "ema20": 71.61,
+   "ma50": 80.08,
+   "ma50w": 73.77,
+   "week_close": 67.35,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     76.35,
-     73.94,
-     74.38
-    ],
     [
      "2026-08-20",
      74.0,
@@ -22129,28 +21535,28 @@
      69.41,
      67.09,
      67.35
+    ],
+    [
+     "2026-12-28",
+     69.62,
+     68.11,
+     68.47
     ]
    ]
   },
   "VSXY": {
-   "last_session": "2026-12-24",
-   "open": 78.0,
-   "high": 78.92,
-   "low": 76.8,
-   "close": 77.17,
-   "ema10": 78.91,
-   "ema20": 82.33,
-   "ma50": 91.75,
-   "ma50w": 72.33,
-   "week_close": 80.54,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 77.08,
+   "high": 78.51,
+   "low": 76.1,
+   "close": 76.41,
+   "ema10": 78.46,
+   "ema20": 81.76,
+   "ma50": 91.46,
+   "ma50w": 72.56,
+   "week_close": 77.17,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     89.98,
-     85.33,
-     88.61
-    ],
     [
      "2026-08-20",
      89.82,
@@ -22684,28 +22090,28 @@
      78.92,
      76.8,
      77.17
+    ],
+    [
+     "2026-12-28",
+     78.51,
+     76.1,
+     76.41
     ]
    ]
   },
   "WAT": {
-   "last_session": "2026-12-24",
-   "open": 484.07,
-   "high": 486.41,
-   "low": 481.33,
-   "close": 486.12,
-   "ema10": 479.57,
-   "ema20": 474.92,
-   "ma50": 465.02,
-   "ma50w": 383.36,
-   "week_close": 483.29,
-   "week_end": "2026-12-18",
+   "last_session": "2026-12-28",
+   "open": 482.01,
+   "high": 486.96,
+   "low": 481.51,
+   "close": 485.06,
+   "ema10": 480.57,
+   "ema20": 475.88,
+   "ma50": 465.83,
+   "ma50w": 385.14,
+   "week_close": 486.12,
+   "week_end": "2026-12-25",
    "bars": [
-    [
-     "2026-08-19",
-     419.37,
-     404.19,
-     415.84
-    ],
     [
      "2026-08-20",
      421.74,
@@ -23239,6 +22645,12 @@
      486.41,
      481.33,
      486.12
+    ],
+    [
+     "2026-12-28",
+     486.96,
+     481.51,
+     485.06
     ]
    ]
   }
